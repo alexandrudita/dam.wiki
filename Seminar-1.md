@@ -1,5 +1,5 @@
 ### Site
-Adresa oficiala a cursului este [pdm.ase.ro](http://www.pdm.ase.ro). In sectiunea "Avizier" apar toate informatiile legate de proiect sau de examen. 
+Adresa oficiala a cursului este [pdm.ase.ro](http://www.pdm.ase.ro). In sectiunea "Avizier" apar toate informatiile legate de proiect sau examen. 
 ### Mediu de lucru
 Mediul de lucru pentru dezvoltarea aplicatiilor mobile este Android Studio.
 Disponibil [aici](http://developer.android.com/sdk/index.html).
