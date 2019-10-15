@@ -4,7 +4,8 @@
 2. [Seminar 2](https://github.com/alexandrudita/dam/wiki/Seminar-2)
 
 ### Teme proiect
-Alocarea este disponibila [aici](https://github.com/alexandrudita/dam/blob/master/TemeProiect.pdf)
+Alocarea temelor este disponibila [aici](https://github.com/alexandrudita/dam/blob/master/TemeProiect.pdf)
+
 Cerintele proiectului se gasesc [aici](http://pdm.ase.ro/selif/Cerinte%20proiecte%20DAM_2019-2020.pdf)
 
 ### Exercitii
