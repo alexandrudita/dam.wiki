@@ -5,3 +5,8 @@
 
 ### Teme proiect
 Alocarea este disponibila [aici](https://github.com/alexandrudita/dam/blob/master/TemeProiect.pdf)
+Cerintele proiectului se gasesc [aici](http://pdm.ase.ro/selif/Cerinte%20proiecte%20DAM_2019-2020.pdf)
+
+### Exercitii
+Sa se creeze un proiect Android care sa contina trei activitati. 
+Sa se realizeze designul celor trei activitati conform surselor din [aceasta arhiva](https://github.com/alexandrudita/dam/blob/master/diverse/Tema_ecrane.rar)
