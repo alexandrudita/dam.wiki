@@ -32,7 +32,7 @@ Din res/menu sa se elimine fisierul **main.xml**.
 Din res/layout sa se elimine fisierele: **fragment_gallery.xml**, **fragment_home.xml**, **fragment_share.xml**, **fragment_send.xml**, **fragment_slideshow.xml**, **fragment_tools.xml**(daca exista).
 
 ### 9. Continut activity_main.xml
-Deschideti fisierul **activity_main.xml** din res/layout. Continutul acestuiar ar trebui sa fie: 
+Deschideti fisierul **activity_main.xml** din res/layout. Continutul acestuia ar trebui sa fie: 
 
 `<?xml version="1.0" encoding="utf-8"?>`
 
@@ -61,7 +61,7 @@ Deschideti fisierul **activity_main.xml** din res/layout. Continutul acestuiar a
 `</androidx.drawerlayout.widget.DrawerLayout>`
 
 ### 10. Continut app_bar_main.xml
-Deschideti fisierul **app_bar_main.xml** din res/layout. Continutul acestuiar ar trebui sa fie: 
+Deschideti fisierul **app_bar_main.xml** din res/layout. Continutul acestuia ar trebui sa fie: 
 
 `<?xml version="1.0" encoding="utf-8"?>`
 
@@ -99,7 +99,7 @@ Deschideti fisierul **app_bar_main.xml** din res/layout. Continutul acestuiar ar
 `</androidx.coordinatorlayout.widget.CoordinatorLayout>`
 
 ### 11. Continut nav_header_main.xml
-Deschideti fisierul **nav_header_main.xml** din res/layout. Continutul acestuiar ar trebui sa fie: 
+Deschideti fisierul **nav_header_main.xml** din res/layout. Continutul acestuia ar trebui sa fie: 
 
 `<?xml version="1.0" encoding="utf-8"?>`
 
@@ -138,3 +138,25 @@ Deschideti fisierul **nav_header_main.xml** din res/layout. Continutul acestuiar
         android:text="@string/nav_header_subtitle" />
 
 `</LinearLayout>`
+
+### 12. Modificare content_main.xml
+Deschideti fisierul **content_main.xml** din res/layout. Continutul acestuia ar trebui sa fie: 
+
+`<?xml version="1.0" encoding="utf-8"?>`
+
+`<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    app:layout_behavior="@string/appbar_scrolling_view_behavior"
+    tools:showIn="@layout/app_bar_main">`
+
+    <FrameLayout
+        android:id="@+id/main_frame_container"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintBottom_toTopOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+`</androidx.constraintlayout.widget.ConstraintLayout>`
