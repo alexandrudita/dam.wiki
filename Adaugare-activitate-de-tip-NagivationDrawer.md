@@ -160,3 +160,17 @@ Deschideti fisierul **content_main.xml** din res/layout. Continutul acestuia ar 
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent" />
 `</androidx.constraintlayout.widget.ConstraintLayout>`
+
+### 13. Modificati activity_main_drawer.xml
+Deschideti fisierul **activity_main_drawer.xml** din res/menu. Continutul acestuia ar trebui sa fie: 
+
+`<?xml version="1.0" encoding="utf-8"?>`
+
+`<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:showIn="navigation_view">`
+
+    <group android:checkableBehavior="single">
+        <!-- adaugati <item> pentru fiecare optiune din meniul lateral-->
+    </group>
+`</menu>`
