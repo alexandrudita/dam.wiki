@@ -1,10 +1,13 @@
+Scopul acestui tutorial este de a realiza o aplicatie mobila care sa contina toate setarile necesare pentru implementarea unui meniu navigabil. Reprezinta suportul pentru seminar 2 din cadrul laboratorului **Dispozitive si Aplicatii Mobile**
+
 ### 1. Creare proiect
+Crearea proiectul se poate face prin File->New->New Project.
 
 ### 2. Adaugare activitate de tip meniu
 In ecranul pentru selectia tipului activitatii principale sa se aleaga optiunea 'Navigation Drawer Activity'.
 
 ### 3. Detalii aplicatie mobila
-Completati urmatoarele campuri: 'Application Name' - **DamNavigationDrawer**, numele aplicatiei; 'Package name' - **eu.ase.ro.dam**, numele pachetului principal in care se vor adauga toate clasele Java ale proiectului. 
+Completati urmatoarele campuri: 'Application Name' - **DamNavigationDrawer**, reprezentand numele aplicatiei; 'Package name' - **eu.ase.ro.dam**, fiind numele pachetului principal in care se vor adauga toate clasele Java ale proiectului. 
 La final apasati **Finish**.
 
 ### 4. Modificare MainActivity
@@ -208,3 +211,6 @@ Modificati continutul acestia astfel:
         actionBarDrawerToggle.syncState();
     }
 `}`
+
+### 15. Rulati aplicatia
+Aplicatia o puteti instala fie pe un emulator, fie pe un dispozitiv mobil cu sistem de operare Android. 
