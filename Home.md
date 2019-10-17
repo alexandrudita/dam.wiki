@@ -8,6 +8,9 @@ Alocarea temelor este disponibila [aici](https://github.com/alexandrudita/dam/bl
 
 Cerintele proiectului se gasesc [aici](http://pdm.ase.ro/selif/Cerinte%20proiecte%20DAM_2019-2020.pdf)
 
+### How to 
+1. [Creare proiect cu meniu NavigationDrawer](https://github.com/alexandrudita/dam/wiki/Creare-proiect-cu-meniu-NavigationDrawer)
+
 ### Exercitii
 1. Sa se creeze un proiect Android care sa contina trei activitati. 
 Sa se realizeze designul celor trei activitati conform surselor din [aceasta arhiva](https://github.com/alexandrudita/dam/blob/master/diverse/Tema_ecrane.rar). Termenul de finalizare 21-22.10.2019.
