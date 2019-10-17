@@ -171,6 +171,40 @@ Deschideti fisierul **activity_main_drawer.xml** din res/menu. Continutul acestu
     tools:showIn="navigation_view">`
 
     <group android:checkableBehavior="single">
-        <!-- adaugati <item> pentru fiecare optiune din meniul lateral-->
+        <!-- adaugati <item> pentru fiecare optiune pe care o doriti in meniul lateral-->
+        <item
+            android:id="@+id/main_nav_home"
+            android:icon="@android:drawable/ic_menu_camera"
+            android:title="@string/main_nav_home_title" />
     </group>
 `</menu>`
+
+### 14. Adaugare meniu in MainActivity
+Deschideti clasa MainActivity din pachetul eu.ase.ro.dam. 
+Modificati continutul acestia astfel: 
+
+`public class MainActivity extends AppCompatActivity {`
+
+    DrawerLayout drawerLayout;
+
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        setContentView(R.layout.activity_main);
+        configNavigation();
+    }
+
+    private void configNavigation() {
+        Toolbar toolbar = findViewById(R.id.toolbar);
+        setSupportActionBar(toolbar);
+        drawerLayout = findViewById(R.id.drawer_layout);
+        ActionBarDrawerToggle actionBarDrawerToggle = new ActionBarDrawerToggle(
+                this,
+                drawerLayout,
+                toolbar,
+                R.string.navigation_drawer_open,
+                R.string.navigation_drawer_close);
+        drawerLayout.addDrawerListener(actionBarDrawerToggle);
+        actionBarDrawerToggle.syncState();
+    }
+`}`
