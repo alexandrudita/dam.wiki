@@ -1,12 +1,15 @@
 ### Componente vizuale:
-* **RadioGroup**
-* **RadioButton**
-* **TextInputLayout**
-* **Spinner**
-* **FloatingActionButton**
+* **RadioGroup** -> container special utilizat pentru gazduirea mai multor RadioButton-uri. Are aceleasi proprietati ca si LinearLayout. Acesta asigura crearea unui context special pentru RadioButton-urile din interiorul sau, asigurand alegerea unei singure optiuni dintr-un set.  Mai multe detalii [aici](https://developer.android.com/reference/android/widget/RadioGroup)
+* **RadioButton** -> O componenta vizuala ce are proprietatea checked pentru a stoca raspunsul utilizatorului. Mai multe detalii [aici](https://developer.android.com/guide/topics/ui/controls/radiobutton)
+* **TextInputLayout** -> este o componenta vizuala care este formata dintr-un EditText, iar in momentul in care user-ul completeaza campul hint-ul EditTextului este transformat intr-un TextView. Mai multe detalii [aici](https://developer.android.com/reference/android/support/design/widget/TextInputLayout)
+* **Spinner** -> este o componenta vizuala ce asigura selectia unei optiuni dintr-o lista derulanta. Lista se incarca intr-un Spinner prin intermediul unui Adapter. Mai multe detalii [aici](https://developer.android.com/guide/topics/ui/controls/spinner)
+* **FloatingActionButton** -> este o componenta vizuala ce a aparut in versiunile recente ale Android-ului, reprezentand o varianta imbunatatita a Button-ului. Acesta are forma de cerc, si inlocuieste eticheta cu o imagine vectorial, ce se poate adauga in res/drawable. Mai multe detalii [aici](https://developer.android.com/reference/android/support/design/widget/FloatingActionButton)
 
 ### Alte elemente:
-* **setOnClickListener**
-* **Intent**
-* **startActivity**
-* **Adapter**
+* **getApplicationContext** -> metoda ce apartine clasei AppCompatActivity, fiind utilizata pentru obtinerea contextului aplicatiei mobile. Contextul reprezinta mediul de care se leaga toate componentele vizuale si activitatile. Fiecare solutie mobila are un context definit, astfel incat sistemul de operare Android sa stie ce informatii incarca in ecranul utilizatorului intr-un anumit moment de timp. 
+* **setOnClickListener** -> metoda ce apartine unor componente, precum: Button sau FloatingActionButton. Este declansata in momentul in care utilizatorul apasa pe componenta vizuala. Primeste ca parametru de intrare o instanta a unei clasei ce trebuie sa implementeze interfata View.OnclickListener. In momentul in care se implementeaza aceasta interfata este obligatoriu suprscrierea metodei onClick. In interiorul acesteia se adauga codul care e doreste sa se execute in momentul declansarii acestui eveniment.
+* **Intent** -> este o clasa care permite deschiderea unei activitati din interiorul alteia. De asemenea, este utilizata pentru transmiterea diferitelor tipuri de date intre activitati. Permite transferul atat a tipurilor primitive - int, long, double, String, cat si a clasele custom - acestea trebuie sa implementeze Serializable sau Parcelable. Constructorul clasei primeste Contextul aplicatiei si class type-ul activitatii pe care o deschidem. 
+* **startActivity** -> metoda ce apartine clasei AppCompatActivity, scopul metodei fiind deschidere unei activitati din interiorul alteia. Constructorul acesteia
+* **Adapter** -> O clasa utilitara care se comporta ca o punte intre componentele vizuale si o lista de elemene. Creaza view-urile pentru fiecare element al unei liste de obiecte. De asemenea, ofera accesul din interfata la lista de obiecte. 
+* **ArrayAdapter** -> este un adapter care foloseste un vector de obiecte. Sursa de preluare a vectorului poate sa fie: in memoria Java, din baza de date, din retea sau din strings.xml. Acest adapter este responsabil sa incarce fiecare element al vectorului intr-un TextView. De asemenea, Textview-ul este populat cu metoda toString() al obiectelor din vector.
+* **string-array** -> tag utilizat pentru definirea unui vector static in res/values/strings.xml
