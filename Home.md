@@ -2,6 +2,7 @@
 ### Laboratoare
 1. [Seminar 1](https://github.com/alexandrudita/dam/wiki/Seminar-1)
 2. [Seminar 2](https://github.com/alexandrudita/dam/wiki/Seminar-2)
+3. [Seminar 3](https://github.com/alexandrudita/dam/wiki/Seminar-3)
 
 ### Teme proiect
 Alocarea temelor este disponibila [aici](https://github.com/alexandrudita/dam/blob/master/TemeProiect.pdf)
