@@ -5,10 +5,15 @@
 3. [Seminar 3](https://github.com/alexandrudita/dam/wiki/Seminar-3)
 4. [Seminar 4](https://github.com/alexandrudita/dam/wiki/Seminar-4)
 
-### Teme proiect
+### Informatii proiect
 Alocarea temelor este disponibila [aici](https://github.com/alexandrudita/dam/blob/master/TemeProiect.pdf)
 
 Cerintele proiectului se gasesc [aici](http://pdm.ase.ro/selif/Cerinte%20proiecte%20DAM_2019-2020.pdf)
+
+Termen de predare:
+* Faza 1: **01.12.2019**
+* Faza 2: **15.12.2019**
+* Faza 3: **05.01.2020**
 
 ### How to 
 1. [Creare proiect cu meniu NavigationDrawer](https://github.com/alexandrudita/dam/wiki/Creare-proiect-cu-meniu-NavigationDrawer)
