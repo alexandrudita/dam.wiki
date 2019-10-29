@@ -1,4 +1,4 @@
-###Informatii aprofundate
+### Informatii aprofundate
 
 * **Bundle** -> clasa container responsabila cu stocarea difertelor informatii ce se doresc a se transmite intre activitati sau de la o activitate catre un fragment. Are dispunerea si utilitate asemanatoare unui Map. Aceasta clasa dispune de metode de tipul cheie-valoare a caror denumire incepe cu 'put'. Metoda **onCreate()** prezinta un paramentru de intrare de tip Bundle, denumit onSavedInstanceState fiind utilizat in salvarea starii unei activitati. Procesul de salvarea consta in pastrea informatii adaugate de utilizator in momentul in care se intampla una din urmatoarele situatii: rotierea dispozitivului mobil sau revenirea in activitatea prin apasarea butonul back. Daca valoarea parametrului **onSavedInstanceState** este null atunci utilizatorul a intrat prima data in activitatea respectiva. 
 
