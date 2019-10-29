@@ -4,7 +4,7 @@
 2. [Seminar 2](https://github.com/alexandrudita/dam/wiki/Seminar-2)
 3. [Seminar 3](https://github.com/alexandrudita/dam/wiki/Seminar-3)
 4. [Seminar 4](https://github.com/alexandrudita/dam/wiki/Seminar-4)
-
+5. [Seminar 5](https://github.com/alexandrudita/dam/wiki/Seminar-5)
 ### Informatii proiect
 Alocarea temelor este disponibila [aici](https://github.com/alexandrudita/dam/blob/master/diverse/TemeProiect.pdf)
 
