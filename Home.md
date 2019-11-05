@@ -22,3 +22,6 @@ Termen de predare:
 ### Exercitii
 1. Sa se creeze un proiect Android care sa contina trei activitati. 
 Sa se realizeze designul celor trei activitati conform surselor din [aceasta arhiva](https://github.com/alexandrudita/dam/blob/master/diverse/Tema_ecrane.rar). Termenul de finalizare 21-22.10.2019.
+
+### Contact 
+Email: alexandru.dita@csie.ase.ro
