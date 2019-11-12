@@ -18,4 +18,14 @@ Json este o cale de stocare a informatiile intr-o forma organizata. Json-ul poat
 
 * **onPreExecute()** -> metoda ce apartine de AsynTask. Este apelata automat de catre aceasta clasa inainte de executie metodei **doInBackground**.
 
-* **onProgress()** -> metoda ce apartine de AsyncTask. Este utilizata pe parcursul executiei metodei **doInBackground** pentru implementarea unor mecanisme de verificare a progresului realizat in cadrul procesarii. 
+* **onProgress()** -> metoda ce apartine de AsyncTask. Este utilizata pe parcursul executiei metodei **doInBackground** pentru implementarea unor mecanisme de verificare a progresului realizat in cadrul procesarii.
+
+* **URL** -> clasa utilizata pentru validarea unui url si pentru obtinerea unei conexiuni.
+
+* **HttpURLConnection** -> reprezinta o conexiune cu o anumita adresa URL. Asigura preluarea informatiilor din locatia dorita.
+
+* **InputStream** -> clasa utilizata pentru preluare unor bucati de informatii dintr-o anumita locatie.
+
+* **InputStreamReader** -> asigura impartirea unui **InputStream** in unitati mai mici de procesare.
+
+* **BufferedReader** -> utilizarea pentru impartirea unui **InputStreamReader** in unitati mici, astfel incat sa se evite aparitia erorilor de tip TimeOut sau OutOfMemory. 
