@@ -22,6 +22,7 @@ Termen de predare:
 1. [Creare proiect cu meniu NavigationDrawer](https://github.com/alexandrudita/dam/wiki/Creare-proiect-cu-meniu-NavigationDrawer)
 2. [Utilizare ConstraintLayout](https://developer.android.com/training/constraint-layout)
 3. [Adaugare BottomNavigationView](https://www.youtube.com/watch?v=tPV8xA7m-iw&t=5s)
+4. [Parsare fisier XML](https://github.com/alexandrudita/dam/wiki/Parsare-fisier-XML)
 
 ### Exercitii
 1. Sa se creeze un proiect Android care sa contina trei activitati. 
