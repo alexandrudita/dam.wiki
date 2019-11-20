@@ -13,9 +13,3 @@ Disponibil [aici](http://developer.android.com/sdk/index.html).
 * setContentView -> metoda utilizata pentru atasarea unui fisier din res/layout unei clase Java care extinde AppCompatActivity(clasa parinte pentru marcarea unei activitati). Parametru de intarare calea catre layout (R.layout.<nume_fisier>)
 * onCreateOptionsMenu - metoda implementata intr-o activitate pentru astarea unui meniu. Parametru de intrare obiect Menu(clasa Java de tip resursa corespunzatoare fisierului xml din res/menu).
 * MenuInflater - clasa utilitara care asigura asocierea dintre un obiect Java de tip Menu cu xml-ul corespunzator din res/menu. Metoda utilizata inflate, care primeste calea catre fisierul xml si instanta Java de tip Menu.
-### Adaugarea unui meniu la nivelul unei activitati
-1. Click dreapta pe folder-ul res -> New -> Android Resource Directory -> Resource type: menu
-2. Click dreapta pe folderul menu(aflat in res) -> New -> Menu resource file -> in File name introduceti numele fisierului
-3. In fisierul creat anterior adaugati item-urile dorite.
-4. In clasa Java asociata activitatii se suprascrie metoda onCreateOptionsMenu (CTRL+O pentru cautarea metodei si suprascrierea ei in clasa)
-5. In onCreateOptionsMenu: getMenuInflate().inflate(<calea catre fisierul din res/menu>, menu);
