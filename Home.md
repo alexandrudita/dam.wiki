@@ -8,10 +8,12 @@
 6. [Seminar 6](https://github.com/alexandrudita/dam/wiki/Seminar-6)
 7. [Seminar 7](https://github.com/alexandrudita/dam/wiki/Seminar-7)
 8. [Seminar 8](https://github.com/alexandrudita/dam/wiki/Seminar-8)
-### Informatii proiect
-Alocarea temelor este disponibila [aici](https://github.com/alexandrudita/dam/blob/master/diverse/TemeProiect.pdf)
+### Informatii generale
+Alocarea temelor pentru proiect este disponibila [aici](https://github.com/alexandrudita/dam/blob/master/diverse/TemeProiect.pdf)
 
 Cerintele proiectului se gasesc [aici](http://pdm.ase.ro/selif/Cerinte%20proiecte%20DAM_2019-2020.pdf)
+
+Adresa oficiala a cursului este [pdm.ase.ro](http://www.pdm.ase.ro). In sectiunea "Avizier" apar toate informatiile legate de proiect sau examen. 
 
 Termen de predare:
 * Faza 1: **01.12.2019 ORA 16:00**
