@@ -8,6 +8,10 @@
 6. [Seminar 6](https://github.com/alexandrudita/dam/wiki/Seminar-6)
 7. [Seminar 7](https://github.com/alexandrudita/dam/wiki/Seminar-7)
 8. [Seminar 8](https://github.com/alexandrudita/dam/wiki/Seminar-8)
+
+### Studiu de caz
+List coduri acces [aici](https://github.com/alexandrudita/dam/blob/master/diverse/StudiuAcces.pdf)
+
 ### Informatii generale
 Alocarea temelor pentru proiect este disponibila [aici](https://github.com/alexandrudita/dam/blob/master/diverse/TemeProiect.pdf)
 
