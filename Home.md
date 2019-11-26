@@ -9,9 +9,6 @@
 7. [Seminar 7](https://github.com/alexandrudita/dam/wiki/Seminar-7)
 8. [Seminar 8](https://github.com/alexandrudita/dam/wiki/Seminar-8)
 
-### Studiu de caz
-Lista coduri de acces [aici](https://github.com/alexandrudita/dam/blob/master/diverse/StudiuAcces.pdf)
-
 ### Informatii generale
 Alocarea temelor pentru proiect este disponibila [aici](https://github.com/alexandrudita/dam/blob/master/diverse/TemeProiect.pdf)
 
@@ -20,7 +17,9 @@ Cerintele proiectului se gasesc [aici](http://pdm.ase.ro/selif/Cerinte%20proiect
 Adresa oficiala a cursului este [pdm.ase.ro](http://www.pdm.ase.ro). In sectiunea "Avizier" apar toate informatiile legate de proiect sau examen. 
 
 Termen de predare:
-* Faza 1: **01.12.2019 ORA 16:00**
+* Faza 1: **01.12.2019 ORA 16:00** -> proiectele se trimit pe mail la adresa alexandru.dita@csie.ase.ro 
+Trebuie sa trimiteti o arhiva cu numele vostru. Va rog sa cititi cu atentie observatiile din cerintele proiectului. 
+ 
 * Faza 2: **15.12.2019 ORA 16:00**
 * Faza 3: **05.01.2020 ORA 16:00**
 
