@@ -20,7 +20,13 @@ Termen de predare:
 * Faza 1: **01.12.2019 ORA 16:00** -> proiectele se trimit pe mail la adresa alexandru.dita@csie.ase.ro 
 Trebuie sa trimiteti o arhiva cu numele vostru. Va rog sa cititi cu atentie observatiile din cerintele proiectului. 
  
-* Faza 2: **15.12.2019 ORA 16:00**
+* Faza 2: **15.12.2019 ORA 16:00** 
+**Observatii:** -> In urma unei intrebari legat despre punctul cu "raport" din proiect, va las acest mesaj ca sa intelegeti ce reprezinta un raport in contextul aplicatiei. 
+Raport, asa cum ati invatat la baze de date, se refera la rezultatul unor query-uri diversificate (clauza where, having) efectuate asupra tabelelor. 
+Pe scurt, un "select  * from table;" nu este suficient. Trebuie sa aveti cel putin clauza `where`. 
+In cerinta proiectului sa aveti grija ca rezultatul obtinut in urma query-urilor ar trebui afisate pe ecranul dispozitivului mobil. 
+`**Exemplu de raport pentru proiectul de seminar:**` afisare jucatorilor care ocupa o anumita pozitie specificata de utilizator sau afisare jucatorilor care au varsta mai are decat o anumita valoare introdusa de utilizator. 
+
 * Faza 3: **05.01.2020 ORA 16:00**
 
 ### How to 
