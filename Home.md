@@ -25,6 +25,7 @@ Trebuie sa trimiteti o arhiva cu numele vostru. Va rog sa cititi cu atentie obse
 Raport, asa cum ati invatat la baze de date, se refera la rezultatul unor query-uri diversificate (clauza where, having) efectuate asupra tabelelor. 
 Pe scurt, un "select  * from table;" nu este suficient. Trebuie sa aveti cel putin clauza _where_. 
 In cerinta proiectului sa aveti grija ca rezultatul obtinut in urma query-urilor ar trebui afisate pe ecranul dispozitivului mobil. 
+
 _**Exemplu de raport pentru proiectul de seminar:**_ afisare jucatorilor care ocupa o anumita pozitie specificata de utilizator sau afisare jucatorilor care au varsta mai are decat o anumita valoare introdusa de utilizator. 
 
 * Faza 3: **05.01.2020 ORA 16:00**
