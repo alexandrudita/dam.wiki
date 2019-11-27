@@ -24,4 +24,4 @@ Aceasta adnotare are trei proprietati, si anume: entities - contine lista de cla
 
 * **@TypeConverter** -> este aplicata asupra unor metode. Asigura conversia intre doua tipuri de date neomogene. Este utilizata in special pentru conversia de la Date la Long/int/String si invers. 
 
-* **@TypeConverters** -> este aplicata asupra clasei abstracte care extinde RoomDatabase. Are o singura proprietate care prezinta lista de convertari pe Room ar trebui sa-i aplice in momentul executarii operatiilor de tip select, insert si update. 
+* **@TypeConverters** -> este aplicata asupra clasei abstracte care extinde RoomDatabase. Are o singura proprietate care prezinta lista de convertari pe care Room ar trebui sa-i aplice in momentul executarii operatiilor de tip select, insert si update. 
