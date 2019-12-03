@@ -9,6 +9,7 @@
 7. [Seminar 7](https://github.com/alexandrudita/dam/wiki/Seminar-7)
 8. [Seminar 8](https://github.com/alexandrudita/dam/wiki/Seminar-8)
 9. [Seminar 9](https://github.com/alexandrudita/dam/wiki/Seminar-9)
+10. [Seminar 10](https://github.com/alexandrudita/dam/wiki/Seminar-10)
 
 ### Informatii generale
 Alocarea temelor pentru proiect este disponibila [aici](https://github.com/alexandrudita/dam/blob/master/diverse/TemeProiect.pdf)
@@ -21,7 +22,7 @@ Termen de predare:
 * Faza 1: **01.12.2019 ORA 16:00** -> proiectele se trimit pe mail la adresa alexandru.dita@csie.ase.ro 
 Trebuie sa trimiteti o arhiva cu numele vostru. Va rog sa cititi cu atentie observatiile din cerintele proiectului. 
  
-* Faza 2: **15.12.2019 ORA 16:00** 
+* Faza 2 + Faza 3: **05.01.2020 ORA 16:00** 
 
 **Observatii:** -> Ce este un "raport" in cadrul proiectului? 
 Raport, asa cum ati invatat la baze de date, se refera la rezultatul unor query-uri diversificate (clauza where, having) efectuate asupra tabelelor. 
@@ -29,8 +30,6 @@ Pe scurt, un "select  * from table;" nu este suficient. Trebuie sa aveti cel put
 Conform cerintei proiectului, rezultatul obtinut in urma query-urilor ar trebui afisate pe ecranul dispozitivului mobil. Prin urmare, sa tineti cont de acest aspect in momentul in care va definiti forma query-urilor.  
 
 _**Exemplu de raport pentru proiectul de seminar:**_ afisarea jucatorilor care ocupa o anumita pozitie specificata de utilizator sau afisarea jucatorilor care au varsta mai are decat o anumita valoare introdusa de utilizator. 
-
-* Faza 3: **05.01.2020 ORA 16:00**
 
 ### How to 
 1. [Adaugarea unei meniu la nivelul unei activitati](https://github.com/alexandrudita/dam/wiki/Adaugarea-unui-meniu-la-nivelul-unei-activitati)
