@@ -79,3 +79,8 @@ De asemenea, in sectiunea **Add Firebase SDK** din pasii de configurare, este pr
 
 Dupa ce proiectul s-a sincronizat cu succes, apasati pe butonul **Next** din pagina de configurare. 
 
+### 3.4 Verificare conexiune intre Firebase si aplicatia mobila
+
+In ultima sectiune din pasii de configurare puteti verifica integrarea din aplicatia mobila si Firebase. Pentru a face acest lucuru, dezinstalati aplicatia mobila de pe emulator/telefon si apasati butonul de Run din Android Studio. 
+Daca procesul de configurare a fost in regula, ar trebui ca in browser sa va apara mesajul **Congratulations, you've successfully added Firebase to your app!**. 
+
