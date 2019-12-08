@@ -65,12 +65,17 @@ Deschideti **build.gradle(Project:<project-name>)** si verificati urmatoarele li
         classpath 'com.google.gms:google-services:4.3.2'
     }
 `
+
 Deschideti **build.gradle(Module:App)** si adaugati urmatoarele linii: 
-*  in **dependencies**: `implementation 'com.google.firebase:firebase-analytics:17.2.0'`
+* valoarea proprietatii **minSdkVersion** sa fie 16
+
+* in **dependencies**: `implementation 'com.google.firebase:firebase-analytics:17.2.0'`
 
 * la finalul fisierului: `apply plugin: 'com.google.gms.google-services'`
 
 La final, apasati pe butonul **Sync now**. 
 
 De asemenea, in sectiunea **Add Firebase SDK** din pasii de configurare, este prezentat continul celor doua fisiere build.gradle.  
+
+Dupa ce proiectul s-a sincronizat cu succes, apasati pe butonul **Next** din pagina de configurare. 
 
