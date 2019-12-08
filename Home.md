@@ -32,7 +32,7 @@ Conform cerintei proiectului, rezultatul obtinut in urma query-urilor ar trebui 
 _**Exemplu de raport pentru proiectul de seminar:**_ afisarea jucatorilor care ocupa o anumita pozitie specificata de utilizator sau afisarea jucatorilor care au varsta mai are decat o anumita valoare introdusa de utilizator. 
 
 ### How to 
-1. [Adaugarea unei meniu la nivelul unei activitati](https://github.com/alexandrudita/dam/wiki/Adaugarea-unui-meniu-la-nivelul-unei-activitati)
+1. [Adaugarea unui meniu la nivelul unei activitati](https://github.com/alexandrudita/dam/wiki/Adaugarea-unui-meniu-la-nivelul-unei-activitati)
 2. [Creare proiect cu meniu NavigationDrawer](https://github.com/alexandrudita/dam/wiki/Creare-proiect-cu-meniu-NavigationDrawer)
 3. [Utilizare ConstraintLayout](https://developer.android.com/training/constraint-layout)
 4. [Adaugare BottomNavigationView](https://www.youtube.com/watch?v=tPV8xA7m-iw&t=5s)
