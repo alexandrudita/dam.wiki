@@ -37,6 +37,7 @@ _**Exemplu de raport pentru proiectul de seminar:**_ afisarea jucatorilor care o
 3. [Utilizare ConstraintLayout](https://developer.android.com/training/constraint-layout)
 4. [Adaugare BottomNavigationView](https://www.youtube.com/watch?v=tPV8xA7m-iw&t=5s)
 5. [Parsare fisier XML](https://github.com/alexandrudita/dam/wiki/Parsare-fisier-XML)
+6. [Adaugare Firebase - Realtime Database](https://github.com/alexandrudita/dam/wiki/Adaugare-Firebase---RealtimeDatabase)
 
 ### Exercitii
 1. Sa se creeze un proiect Android care sa contina trei activitati. 
