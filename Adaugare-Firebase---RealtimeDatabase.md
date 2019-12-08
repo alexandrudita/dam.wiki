@@ -69,7 +69,11 @@ Deschideti **build.gradle(Project:<project-name>)** si verificati urmatoarele li
 Deschideti **build.gradle(Module:App)** si adaugati urmatoarele linii: 
 * valoarea proprietatii **minSdkVersion** sa fie 16
 
-* in **dependencies**: `implementation 'com.google.firebase:firebase-analytics:17.2.0'`
+* in **dependencies**: 
+
+`implementation 'com.google.firebase:firebase-analytics:17.2.0'`
+
+ `implementation 'com.google.firebase:firebase-database:19.2.0'`
 
 * la finalul fisierului: `apply plugin: 'com.google.gms.google-services'`
 
