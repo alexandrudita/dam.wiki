@@ -33,6 +33,8 @@ Conform cerintei proiectului, rezultatul obtinut in urma query-urilor ar trebui 
 
 _**Exemplu de raport pentru proiectul de seminar:**_ afisarea jucatorilor care ocupa o anumita pozitie specificata de utilizator sau afisarea jucatorilor care au varsta mai are decat o anumita valoare introdusa de utilizator. 
 
+-> operatiile CRUD executate asupra bazei de date sa nu se faca direct pe firul principal de executie. (a nu se utiliza proprietate allowmainthreadqueries)
+
 Proiectele se trimit pe mail la adresa alexandru.dita@csie.ase.ro 
 Trebuie sa trimiteti o arhiva cu numele vostru. Va rog sa cititi cu atentie observatiile din cerintele proiectului. 
 
