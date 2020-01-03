@@ -45,6 +45,7 @@ Trebuie sa trimiteti o arhiva cu numele vostru. Va rog sa cititi cu atentie obse
 4. [Adaugare BottomNavigationView](https://www.youtube.com/watch?v=tPV8xA7m-iw&t=5s)
 5. [Parsare fisier XML](https://github.com/alexandrudita/dam/wiki/Parsare-fisier-XML)
 6. [Adaugare Firebase - Realtime Database](https://github.com/alexandrudita/dam/wiki/Adaugare-Firebase---RealtimeDatabase)
+7. [Tutorial Foreign Key in Room](https://android.jlelse.eu/android-architecture-components-room-relationships-bf473510c14a)
 
 ### Exercitii
 1. Sa se creeze un proiect Android care sa contina trei activitati. 
