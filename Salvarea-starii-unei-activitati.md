@@ -7,7 +7,7 @@ Cu toate acestea, exista cateva situatii in care salvarea automata nu functionea
 
 Prin urmare, daca listele Java sunt utilizate pentru popularea unor componente vizuale(ex ListView) ar trebui suprascrisa metoda onSaveInstanceState pentru a adauga in obiectul **savedInstanceState** listele Java. 
 
-In urmatoarele link-uri sunt prezentate cateva tutoriale despre salvarea starii:
+In urmatoarele link-uri sunt prezentate mecanismele pentru salvarea/restaurarea starii unei activitati:
 
 * https://developer.android.com/guide/components/activities/activity-lifecycle
 * https://medium.com/@doyouseeitmyway/save-and-restore-instance-state-made-easy-cf6f175f54b0
