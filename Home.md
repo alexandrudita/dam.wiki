@@ -58,6 +58,7 @@ Modalitatea de accesare a conturilor a fost prezentata la curs de catre domnul P
 5. [Parsare fisier XML](https://github.com/alexandrudita/dam/wiki/Parsare-fisier-XML)
 6. [Adaugare Firebase - Realtime Database](https://github.com/alexandrudita/dam/wiki/Adaugare-Firebase---RealtimeDatabase)
 7. [Tutorial Foreign Key in Room](https://android.jlelse.eu/android-architecture-components-room-relationships-bf473510c14a)
+8. [Tutorial salvarea/restaurarea starii unei activitati](https://github.com/alexandrudita/dam/wiki/Salvarea-starii-unei-activitati)
 
 ### Exercitii
 1. Sa se creeze un proiect Android care sa contina trei activitati. 
