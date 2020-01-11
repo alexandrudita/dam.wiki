@@ -1,4 +1,8 @@
 # Cuprins 
+## Anunt important
+
+**DISTRIBUIREA CELOR DIN AN SUPLIMENTAR PENTRU SUSTINEREA TESTULUI DIN ULTIMA SAPTAMANA ESTE DISPONIBILA [AICI](https://github.com/alexandrudita/dam/wiki/Sustinere-test-grila-saptamana-14---An-Suplimentar)**
+
 ### Laboratoare
 1. [Seminar 1](https://github.com/alexandrudita/dam/wiki/Seminar-1)
 2. [Seminar 2](https://github.com/alexandrudita/dam/wiki/Seminar-2)
@@ -37,18 +41,6 @@ _**Exemplu de raport pentru proiectul de seminar:**_ afisarea jucatorilor care o
 
 Proiectele se trimit pe mail la adresa alexandru.dita@csie.ase.ro 
 Trebuie sa trimiteti o arhiva cu numele vostru. Va rog sa cititi cu atentie observatiile din cerintele proiectului. 
-
-
-## Anunt trimitere proiect
-
-**Am primit multe mail-uri in legatura cu structura proiectul, componenta acestei faze sau trimiterea pe pdm.ase.ro a proiectelor.**
-
-**In cerinta este specificat foarte clar ca toate fazele intermediare ale proiectului se trimit catre profesorul de seminar, ultima faza este tot una intermediara, fiind o parte componenta  a intregului proiect. Prin urmare, maine ar trebui sa-mi trimiteti proiectul in versiune finala + documentatia acestuia, respectand structura de foldere din cerinte.**
-
-**Pe platforma pdm.ase.ro se va incarca in ultima saptamana de scoala, aceeasi arhiva pe care o primesc maine.
-Scopul platformei este de a centraliza proiectele la nivel de an si de a le supune verificarii antiplagiat. 
-Mare atentie, daca nu urcati proiectul pe platforma nu se ia in considerare punctajul de seminar. 
-Modalitatea de accesare a conturilor a fost prezentata la curs de catre domnul Pocatilu. Saptamana urmatoare, cei care aveti probleme, puteti sa-l contactati la curs.**
 
 ### How to 
 1. [Adaugarea unui meniu la nivelul unei activitati](https://github.com/alexandrudita/dam/wiki/Adaugarea-unui-meniu-la-nivelul-unei-activitati)
