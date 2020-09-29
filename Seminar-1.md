@@ -57,3 +57,5 @@ In urmatoarele link-uri sunt prezentate mecanismele pentru salvarea/restaurarea 
 
 * https://developer.android.com/guide/components/activities/activity-lifecycle
 * https://medium.com/@doyouseeitmyway/save-and-restore-instance-state-made-easy-cf6f175f54b0
+
+https://github.com/alexandrudita/dam/blob/master/diverse/Ierarhie%20clasa%20R.jpeg
