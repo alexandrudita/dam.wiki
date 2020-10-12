@@ -30,4 +30,4 @@
 * **Paramentru in Strings.xml** -> In strings.xml se pot adauga mesaje statice cu parametru. Regula de formare a acestora este: **%<nr_parametru>$<tip_date>**, unde nr_parametru - este o valoare > 0, reprezentand pozitia parametrului din metoda **getString**; tip_date - se poate afisa s(string), i(int), d(double). Exemplu: _<string name="name_key">Buna %1$s</string>_  
 * **getString** -> metoda pusa la dispozitie de pachetul core Android. Este utilizata pentru incarcarea unui text din strings.xml. Are doua implementari, prima accepta doar id-ul resursei din strings.xml, iar cea de a doua accepta pe langa id-ul resurse si un numarul variabil de paramentri care reprezinta valorile variabilelor dinamice declarate in strings.xml. Mai multe detalii gasiti [aici](https://developer.android.com/guide/topics/resources/string-resource#formatting-strings)
 
-![Formular Adaugare Date](https://github.com/alexandrudita/dam/blob/master/diverse/formular_de_adaugare.png)
+![Formular Adaugare Date](https://github.com/alexandrudita/dam/blob/master/diverse/formular_adaugare.png)
