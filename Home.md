@@ -5,6 +5,7 @@
 2. Suport teoretic: 
    * [Seminar 1](https://github.com/alexandrudita/dam/wiki/Seminar-1)
    * [Seminar 2](https://github.com/alexandrudita/dam/wiki/Seminar-2)
+   * [Seminar 3](https://github.com/alexandrudita/dam/wiki/Seminar-3)
 ### Informatii generale
 
 Adresa oficiala a cursului este [pdm.ase.ro](http://www.pdm.ase.ro). In sectiunea "Avizier" apar toate informatiile legate de proiect sau examen. 
