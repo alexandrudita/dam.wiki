@@ -16,7 +16,8 @@ Cerintele proiectului sunt disponibile [aici](http://pdm.ase.ro/selif/Cerinte%20
 ### Seminar 3 1085 & ID
 Va rog sa intrati pe Zoom la adresa urmatoare: https://ase.zoom.us/j/83088352835?pwd=TUlIRFRvWEd5TTh2YmtNOFc1Nzlsdz09
 #### Anunt!
-Pana **Duminica, 18.10.2020, ora 23:55** va rog sa va formati echipele de proiect. Excel-ul este disponibil [aici](https://docs.google.com/spreadsheets/d/1WOkxNtzpO48hGin_vu96JQEJgcx0MVOeFKHKlIYEOok/edit?usp=sharing)  
+Pana **Duminica, 18.10.2020, ora 23:55** va rog sa va formati echipele de proiect. Excel-ul este disponibil [aici](https://docs.google.com/spreadsheets/d/1WOkxNtzpO48hGin_vu96JQEJgcx0MVOeFKHKlIYEOok/edit?usp=sharing)
+Cei de la ID nu lucrati in echipa. 
 
 ### How to 
 
