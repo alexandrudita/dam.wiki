@@ -17,6 +17,10 @@ Cerintele proiectului sunt disponibile [aici](http://pdm.ase.ro/selif/Cerinte%20
 12:00**
 
 ### How to 
+1. [Adaugarea unui meniu la nivelul unei activitati](https://github.com/alexandrudita/dam/wiki/Adaugarea-unui-meniu-la-nivelul-unei-activitati)
+2. [Creare proiect cu meniu NavigationDrawer](https://github.com/alexandrudita/dam/wiki/Creare-proiect-cu-meniu-NavigationDrawer)
+3. [Adaugare BottomNavigationView](https://www.youtube.com/watch?v=tPV8xA7m-iw&t=5s)
+4. [Utilizare ConstraintLayout](https://developer.android.com/training/constraint-layout)
 
 ### Contact 
 Email: alexandru.dita@csie.ase.ro
