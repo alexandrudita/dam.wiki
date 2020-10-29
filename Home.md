@@ -25,6 +25,7 @@ Va rog sa va conectati pe Zoom la adresa: https://ase.zoom.us/j/86162378669?pwd=
 2. [Creare proiect cu meniu NavigationDrawer](https://github.com/alexandrudita/dam/wiki/Creare-proiect-cu-meniu-NavigationDrawer)
 3. [Adaugare BottomNavigationView](https://www.youtube.com/watch?v=tPV8xA7m-iw&t=5s)
 4. [Utilizare ConstraintLayout](https://developer.android.com/training/constraint-layout)
+5. [Material Design - Building Theme in Android](https://material.io/blog/android-material-theme-shape)
 
 ### Contact 
 Email: alexandru.dita@csie.ase.ro
