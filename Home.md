@@ -18,8 +18,8 @@ Puteti gasi componenta acestora in Excel-ul urmator: https://docs.google.com/spr
 Cerintele proiectului sunt disponibile [aici](http://pdm.ase.ro/selif/Cerinte%20proiecte%20DAM_2020-2021.pdf). Termenul de predare este **03.01.2021, ora 
 12:00**
 3. Tema 1 pentru cei de la zi a fost publicata pe online.ase.ro. De asemenea, enuntul se poate accesa de [aici](https://github.com/alexandrudita/dam/blob/master/diverse/enunt_teme/tema1.pdf). Termenul de predare **31.10.2020, ora 23:55**
-4. Seminar 5 1086
-Va rog sa va conectati pe Zoom la adresa: https://ase.zoom.us/j/86162378669?pwd=UU9iVEFpNXU5blZ4QXh6RFo0ZnQ5UT09
+4. Seminar 5 1085
+Va rog sa va conectati pe Zoom la adresa: https://ase.zoom.us/j/85637129160?pwd=Sk5UYVpPZ0hVTnJpV2FJOUwwa3d6UT09
 ### How to 
 1. [Adaugarea unui meniu la nivelul unei activitati](https://github.com/alexandrudita/dam/wiki/Adaugarea-unui-meniu-la-nivelul-unei-activitati)
 2. [Creare proiect cu meniu NavigationDrawer](https://github.com/alexandrudita/dam/wiki/Creare-proiect-cu-meniu-NavigationDrawer)
