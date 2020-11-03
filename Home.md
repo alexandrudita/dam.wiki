@@ -18,6 +18,9 @@ Adresa oficiala a cursului este [pdm.ase.ro](http://www.pdm.ase.ro). In sectiune
 Puteti gasi componenta acestora in Excel-ul urmator: https://docs.google.com/spreadsheets/d/1WOkxNtzpO48hGin_vu96JQEJgcx0MVOeFKHKlIYEOok/edit?usp=sharing
 Cerintele proiectului sunt disponibile [aici](http://pdm.ase.ro/selif/Cerinte%20proiecte%20DAM_2020-2021.pdf). Termenul de predare este **03.01.2021, ora 
 12:00**
+
+3. Seminar 6 1087 & 1088
+Va rog sa va conectati pe Zoom la adresa: https://ase.zoom.us/j/84568200647?pwd=THMwa3dGcHJ5Zld3TCtkRjFkZy9LZz09
 ### How to 
 1. [Adaugarea unui meniu la nivelul unei activitati](https://github.com/alexandrudita/dam/wiki/Adaugarea-unui-meniu-la-nivelul-unei-activitati)
 2. [Creare proiect cu meniu NavigationDrawer](https://github.com/alexandrudita/dam/wiki/Creare-proiect-cu-meniu-NavigationDrawer)
