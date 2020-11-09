@@ -3,7 +3,7 @@
 * **Executor** -> este o clasa din pachetul Java.io responsabila cu gestionarea rularii diferitelor 
 thread-uri pe care aplicatiile doresc sa le ruleze. Aceasta clasa asigura decuplarea momentului in care 
 sistemul apeleaza pornirea unui thread (new Runnable(){...} sau new Thread()) si momentul efectiv in 
-care acesta incepe sa procesarea informatiilor (apeleaza metoda run()). Prin urmare, cu ajutorul acestei 
+care acesta incepe procesarea informatiilor (apeleaza metoda run()). Prin urmare, cu ajutorul acestei 
 clase se obtine o utilizare mai eficienta a resurselor sistemului de operare. Mai multe detalii 
 [aici](https://docs.oracle.com/javase/8/docs/api/java/util/concurrent/Executor.html)
 * **Handler** -> clasa specifica aplicatiilor Android care gestioneaza o coada de mesaje de tip Runnable. 
