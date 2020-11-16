@@ -12,6 +12,7 @@ Adresa oficiala a cursului este [pdm.ase.ro](http://www.pdm.ase.ro). In sectiune
    * [Seminar 5](https://github.com/alexandrudita/dam/wiki/Seminar-5)
    * [Seminar 6](https://github.com/alexandrudita/dam/wiki/Seminar-6)
    * [Seminar 7](https://github.com/alexandrudita/dam/wiki/Seminar-7)
+   * [Seminar 8](https://github.com/alexandrudita/dam/wiki/Seminar-8)
 ### Anunturi!
 1. Platforma online.ase.ro este functionala. Prin urmare, rog studentii din an suplimentar, atat forma de invatamant zi, cat si distanta (ID), care nu au acces pe online la seminar sa-mi trimita un mail pentru a primi cheia de acces. 
 
