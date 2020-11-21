@@ -1,4 +1,4 @@
-### Reprogramare Seminar 9 grupa 1085, Miercuri 25.11.2020, ora 17:00
+### Reprogramare Seminar 9 grupa 1085, Miercuri 25.11.2020, ora 17:30
 ### Informatii generale
 
 Adresa oficiala a cursului este [pdm.ase.ro](http://www.pdm.ase.ro). In sectiunea "Avizier" apar toate informatiile legate de proiect sau examen. 
