@@ -11,7 +11,7 @@ Disponibil [aici](http://developer.android.com/sdk/index.html).
   * **onPause()/onStop()** - _se pot executa de mai multe ori. Sunt declansate in momentul in care activitatea nu se mai afla pe firul principal de executie al telefonului(ex: 
   introducem aplicatia in background). In interiorul acestor metode se realizeaza inchiderea diverselor conexiune_; 
   * **onResume()/onStart()** - _se pot executa de mai multe ori. Sunt declansate in momentul in care activitatea revine pe firul principal de executie al telefonului. 
-  In interiorul acestora se refac conexiunele externe_; 
+  In interiorul acestora se refac conexiunile externe_; 
   * **onDestroy** - _se executa o singura data, in momentul in care se doreste distrugerea activitatii. Ex: se inchide aplicatia, se apeleaza metoda finish()_
 * **Utilizarea resurselor** -> se realizeaza dupa urmatoarele reguli: 
   * **in fisierele xml**: 
