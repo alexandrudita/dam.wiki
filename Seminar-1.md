@@ -30,7 +30,7 @@ Aceste mesaje sunt utile pentru debug.
 * **Bundle** -> clasa container responsabila cu stocarea difertelor informatii 
 ce se doresc a se transmite intre activitati sau de la o activitate catre un fragment.
 Aceasta clasa dispune de metode de tipul cheie-valoare a caror denumire incepe cu 
-'put'. Metoda **onCreate()** prezinta un paramentru de intrare de tip Bundle, 
+'put'. Metoda **onCreate()** prezinta un parametru de intrare de tip Bundle, 
 denumit onSavedInstanceState fiind utilizat in salvarea starii unei activitati.
 Daca valoarea parametrului **onSavedInstanceState** este null atunci utilizatorul 
 a intrat prima data in activitatea respectiva. 
