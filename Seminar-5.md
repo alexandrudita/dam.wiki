@@ -4,7 +4,7 @@
 a se transmite intre activitati sau de la o activitate catre un fragment. 
 Din punct de vedere tehnic are aceeasi structura ca un Map. 
 Aceasta clasa dispune de metode de tipul cheie-valoare a caror denumire incepe cu 'put'.
- Metoda **onCreate()** prezinta un paramentru de intrare de tip Bundle, 
+ Metoda **onCreate()** prezinta un parametru de intrare de tip Bundle, 
  denumit onSavedInstanceState fiind utilizat in salvarea starii unei activitati. 
 * **Fragment** -> reprezinta o parte reutilizabila dintr-o interfata. Fragmentul este asemanator unei 
 activitati fiind compus din: o clasa Java - ce extinde _Fragment_; un fisier xm - ce se regaseste in res/layout reprezentand interfata fragmentului.
