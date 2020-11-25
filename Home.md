@@ -34,6 +34,7 @@ Va rog sa va conectati pe Zoom la adresa: https://ase.zoom.us/j/89219072443?pwd=
 3. [Adaugare BottomNavigationView](https://www.youtube.com/watch?v=tPV8xA7m-iw&t=5s)
 4. [Utilizare ConstraintLayout](https://developer.android.com/training/constraint-layout)
 5. [Material Design - Building Theme in Android](https://material.io/blog/android-material-theme-shape)
+6. [Parsare fisier XML](https://github.com/alexandrudita/dam/wiki/Parsare-fisier-XML)
 
 ### Contact 
 Email: alexandru.dita@csie.ase.ro
