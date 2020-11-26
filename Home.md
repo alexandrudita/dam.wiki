@@ -22,7 +22,7 @@ Cerintele proiectului sunt disponibile [aici](http://pdm.ase.ro/selif/Cerinte%20
 12:00**
 
 3. Alocarea temelor de proiect pentru cei de la ID (invatamant la distanta) a fost finalizata. 
-Aceasta este disponobila in Excelul urmator: https://docs.google.com/spreadsheets/d/1NQ7NokMGYtqV7Olt6lIHvC_Ktm6fp8qUsSSV7P9YKDw/edit?usp=sharing 
+Aceasta este disponibila in Excelul urmator: https://docs.google.com/spreadsheets/d/1NQ7NokMGYtqV7Olt6lIHvC_Ktm6fp8qUsSSV7P9YKDw/edit?usp=sharing 
 Cerintele proiectului sunt disponibile [aici](https://github.com/alexandrudita/dam/blob/master/id/Cerinte_Proiect_DAM_2020_2021_ID.pdf). Termenul de predare este **10.01.2020, ora 17:00**.
 
 4. Seminar 9 1086
