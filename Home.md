@@ -32,6 +32,7 @@ Cerintele proiectului sunt disponibile [aici](https://github.com/alexandrudita/d
 4. [Utilizare ConstraintLayout](https://developer.android.com/training/constraint-layout)
 5. [Material Design - Building Theme in Android](https://material.io/blog/android-material-theme-shape)
 6. [Parsare fisier XML](https://github.com/alexandrudita/dam/wiki/Parsare-fisier-XML)
+7. [Despre Singleton Design Pattern](https://www.journaldev.com/1377/java-singleton-design-pattern-best-practices-examples)
 
 ### Contact 
 Email: alexandru.dita@csie.ase.ro
