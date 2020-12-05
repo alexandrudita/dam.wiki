@@ -12,6 +12,7 @@ Adresa oficiala a cursului este [pdm.ase.ro](http://www.pdm.ase.ro). In sectiune
    * [Seminar 6](https://github.com/alexandrudita/dam/wiki/Seminar-6)
    * [Seminar 7](https://github.com/alexandrudita/dam/wiki/Seminar-7)
    * [Seminar 8](https://github.com/alexandrudita/dam/wiki/Seminar-8)
+   * [Seminar 10](https://github.com/alexandrudita/dam/wiki/Seminar-10)
 ### Anunturi!
 1. Platforma online.ase.ro este functionala. Prin urmare, rog studentii din an suplimentar, atat forma de invatamant zi, cat si distanta (ID), care nu au acces pe online la seminar sa-mi trimita un mail pentru a primi cheia de acces. 
 
@@ -23,9 +24,6 @@ Cerintele proiectului sunt disponibile [aici](http://pdm.ase.ro/selif/Cerinte%20
 3. Alocarea temelor de proiect pentru cei de la ID (invatamant la distanta) a fost finalizata. 
 Aceasta este disponibila in Excelul urmator: https://docs.google.com/spreadsheets/d/1NQ7NokMGYtqV7Olt6lIHvC_Ktm6fp8qUsSSV7P9YKDw/edit?usp=sharing 
 Cerintele proiectului sunt disponibile [aici](https://github.com/alexandrudita/dam/blob/master/id/Cerinte_Proiect_DAM_2020_2021_ID.pdf). Termenul de predare este **10.01.2020, ora 17:00**.
-
-4. Seminar 10 1085, 1087 & 1088
-Va rog sa va conectati pe Zoom la adresa: https://ase.zoom.us/j/81842702213?pwd=ZkpXYmN1QndZMjhTOTAzbHk0YnJEUT09
 
 ### How to 
 1. [Adaugarea unui meniu la nivelul unei activitati](https://github.com/alexandrudita/dam/wiki/Adaugarea-unui-meniu-la-nivelul-unei-activitati)
