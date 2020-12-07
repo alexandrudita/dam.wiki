@@ -35,6 +35,8 @@ Cerintele proiectului sunt disponibile [aici](https://github.com/alexandrudita/d
 5. [Material Design - Building Theme in Android](https://material.io/blog/android-material-theme-shape)
 6. [Parsare fisier XML](https://github.com/alexandrudita/dam/wiki/Parsare-fisier-XML)
 7. [Despre Singleton Design Pattern](https://www.journaldev.com/1377/java-singleton-design-pattern-best-practices-examples)
+8. [Room Foreign Key tutorial](https://android.jlelse.eu/android-architecture-components-room-relationships-bf473510c14a)
+9. [Room Foreign Key - Android Developer Documentation](https://developer.android.com/reference/android/arch/persistence/room/ForeignKey.html)
 
 ### Contact 
 Email: alexandru.dita@csie.ase.ro
