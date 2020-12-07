@@ -44,6 +44,10 @@ neomogene. Este utilizata in special pentru conversia de la Date la Long/int/Str
 proprietate care prezinta lista de converters pe care Room ar trebui sa-i aplice in momentul executarii 
 operatiilor de tip select, insert si update. 
 
+### Room Gradle dependencies 
+    implementation 'android.arch.persistence.room:runtime:1.1.1'
+    annotationProcessor 'android.arch.persistence.room:compiler:1.1.1'
+
 ### Schema integrare Room & SQLite intr-o aplicatie mobila
 
 ![Integrare Room & SQLite](https://github.com/alexandrudita/dam/blob/master/diverse/integrare_room.png)
