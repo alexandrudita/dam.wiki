@@ -26,7 +26,7 @@ Cerintele proiectului sunt disponibile [aici](http://pdm.ase.ro/selif/Cerinte%20
 Aceasta este disponibila in Excelul urmator: https://docs.google.com/spreadsheets/d/1NQ7NokMGYtqV7Olt6lIHvC_Ktm6fp8qUsSSV7P9YKDw/edit?usp=sharing 
 Cerintele proiectului sunt disponibile [aici](https://github.com/alexandrudita/dam/blob/master/id/Cerinte_Proiect_DAM_2020_2021_ID.pdf). Termenul de predare este **10.01.2020, ora 17:00**.
 
-4. Tema 2 a fost definita pe online.ase.ro in sectiunea calendar, saptamana **7-13 Decembrie**. Termenul de predare este **13.12.2020, ora 12:00**.
+4. Tema 2 a fost definita pe online.ase.ro in sectiunea calendar, saptamana **7-13 Decembrie**. Termenul de predare este **13.12.2020, ora 12:00**. Cerintele se pot acces si [aici](https://github.com/alexandrudita/dam/blob/master/diverse/enunt_teme/tema2.pdf)
 
 5. Seminar 11 1087 & 1088
 Va rog sa va conectati pe Zoom la adresa: https://ase.zoom.us/j/86387792019?pwd=RGYwRzhmVmJPWHJhL1M4RTZhTWdTdz09
