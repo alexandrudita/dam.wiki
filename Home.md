@@ -28,6 +28,9 @@ Cerintele proiectului sunt disponibile [aici](https://github.com/alexandrudita/d
 
 4. Tema 2 a fost definita pe online.ase.ro in sectiunea calendar, saptamana **7-13 Decembrie**. Termenul de predare este **13.12.2020, ora 12:00**.
 
+5. Seminar 11 1087 & 1088
+Va rog sa va conectati pe Zoom la adresa: https://ase.zoom.us/j/86387792019?pwd=RGYwRzhmVmJPWHJhL1M4RTZhTWdTdz09
+
 ### How to 
 1. [Adaugarea unui meniu la nivelul unei activitati](https://github.com/alexandrudita/dam/wiki/Adaugarea-unui-meniu-la-nivelul-unei-activitati)
 2. [Creare proiect cu meniu NavigationDrawer](https://github.com/alexandrudita/dam/wiki/Creare-proiect-cu-meniu-NavigationDrawer)
