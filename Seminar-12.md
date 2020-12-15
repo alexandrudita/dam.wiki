@@ -7,7 +7,7 @@ componente vizuale custom.
 parametru de intrare al metodei onDraw
 * **getHeight** -> metoda disponibila la nivelul clasei Canvas. Ofera informatii despre inaltimea 
 dispozitivului mobil
-* **getWitdh** -> metoda disponibila la nivelul clasei Canvas. Ofera informatii despre latimea 
+* **getWidth** -> metoda disponibila la nivelul clasei Canvas. Ofera informatii despre latimea 
 dispozitivului mobil
 
 
