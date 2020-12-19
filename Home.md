@@ -40,6 +40,7 @@ Va rog sa va conectati pe Zoom la adresa: https://ase.zoom.us/j/84748225573?pwd=
 7. [Despre Singleton Design Pattern](https://www.journaldev.com/1377/java-singleton-design-pattern-best-practices-examples)
 8. [Room Foreign Key tutorial](https://android.jlelse.eu/android-architecture-components-room-relationships-bf473510c14a)
 9. [Room Foreign Key - Android Developer Documentation](https://developer.android.com/reference/android/arch/persistence/room/ForeignKey.html)
+10. [PieChart tutorial - librarie externa](https://www.youtube.com/watch?v=8BcTXbwDGbg&ab_channel=CodingWithMitch)
 
 ### Contact 
 Email: alexandru.dita@csie.ase.ro
