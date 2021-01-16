@@ -27,8 +27,8 @@ Cerintele proiectului sunt disponibile [aici](http://pdm.ase.ro/selif/Cerinte%20
 Aceasta este disponibila in Excelul urmator: https://docs.google.com/spreadsheets/d/1NQ7NokMGYtqV7Olt6lIHvC_Ktm6fp8qUsSSV7P9YKDw/edit?usp=sharing 
 Cerintele proiectului sunt disponibile [aici](https://github.com/alexandrudita/dam/blob/master/id/Cerinte_Proiect_DAM_2020_2021_ID.pdf). Termenul de predare este **10.01.2020, ora 17:00**.
 
-4. Seminar 13 1086
-Va rog sa va conectati pe Zoom la adresa: https://ase.zoom.us/j/87162095765?pwd=dXVES1BuYnBsMFUwUmVHcGlHVDRUdz09
+4. Seminar 13 1085
+Va rog sa va conectati pe Zoom la adresa: https://ase.zoom.us/j/87877259447?pwd=a254RldpdEE2eW9PTmdmcHFHVkJVdz09
 
 ### How to 
 1. [Adaugarea unui meniu la nivelul unei activitati](https://github.com/alexandrudita/dam/wiki/Adaugarea-unui-meniu-la-nivelul-unei-activitati)
