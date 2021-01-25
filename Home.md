@@ -28,6 +28,8 @@ Adresa oficiala a cursului este [pdm.ase.ro](http://www.pdm.ase.ro). In sectiune
 8. [Room Foreign Key tutorial](https://android.jlelse.eu/android-architecture-components-room-relationships-bf473510c14a)
 9. [Room Foreign Key - Android Developer Documentation](https://developer.android.com/reference/android/arch/persistence/room/ForeignKey.html)
 10. [PieChart tutorial - librarie externa](https://www.youtube.com/watch?v=8BcTXbwDGbg&ab_channel=CodingWithMitch)
+11. [Fisiere - Citire/Salvare External Storage](https://www.journaldev.com/9400/android-external-storage-read-write-save-file)
+12. [Fisiere - Citire/Salvare Internal Storage](https://www.journaldev.com/9383/android-internal-storage-example-tutorial)
 
 ### Contact 
 Email: alexandru.dita@csie.ase.ro
