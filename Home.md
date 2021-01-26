@@ -16,6 +16,7 @@ Adresa oficiala a cursului este [pdm.ase.ro](http://www.pdm.ase.ro). In sectiune
    * [Seminar 11](https://github.com/alexandrudita/dam/wiki/Seminar-11) 
    * [Seminar 12](https://github.com/alexandrudita/dam/wiki/Seminar-12) 
    * [Seminar 13](https://github.com/alexandrudita/dam/wiki/Seminar-13) 
+   * [Sisc Tutoring - arhiva](https://github.com/alexandrudita/dam/tree/master/diverse/sisc%20tutoring)
 
 ### How to 
 1. [Adaugarea unui meniu la nivelul unei activitati](https://github.com/alexandrudita/dam/wiki/Adaugarea-unui-meniu-la-nivelul-unei-activitati)
