@@ -1,6 +1,3 @@
-# ANUNT RESTANTA 
-## Pe online.ase.ro am adaugat sectiunea 'Proiect restanta' in care puteti gasi toate detaliile despre transmiterea proiectului.(mesajul este adresat atat celor de la ZI cat si celor de la ID)
-
 ### Informatii generale
 
 Adresa oficiala a cursului este [pdm.ase.ro](http://www.pdm.ase.ro). In sectiunea "Avizier" apar toate informatiile legate de proiect sau examen. 
