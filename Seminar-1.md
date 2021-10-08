@@ -26,7 +26,13 @@ Disponibil [aici](http://developer.android.com/sdk/index.html).
 care extinde AppCompatActivity(clasa parinte pentru marcarea unei activitati). Parametrul de intarare reprezinta calea
  catre layout (R.layout.<nume_fisier>)
 * **Log** -> clasa utilizata pentru a scrie diverse mesaje in View-ul Logcat din Andriod Studio. 
-Aceste mesaje sunt utile pentru debug.  
+Aceste mesaje sunt utile pentru debug.
+* **Toast** -> Clasa Java prin intermediul careia se afiseaza mesaje temporare pe ecranul dispozitivului mobil. Pentru construirea unei instante, se utilizeaza metoda **makeText()** care are trei date de intrare:
+   * Contextul aplicatiei; 
+   * Id-ul resursei din strings.xml care reprezinta mesajul ce se afieaza;
+   * durata de afisarea ce se masoara in milisecunde. 
+   
+    Pentru a afisa mesajul pe ecran se apeleaza metoda **show()**.  
 * **MenuInflater** - clasa utilitara care asigura asocierea dintre un obiect Java de tip Menu cu xml-ul corespunzator din res/menu. Metoda utilizata inflate, care primeste calea catre fisierul xml si instanta Java de tip Menu.
 
 Verificati tutorialul pentru adaugarea meniului clasic din sectiunea [How to](https://github.com/alexandrudita/dam/wiki#how-to)
