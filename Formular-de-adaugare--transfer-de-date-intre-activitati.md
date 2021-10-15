@@ -1,5 +1,6 @@
 Scopul acestui tutorial este de a prezenta pasii necesari pentru preluarea informatiilor de la utilizator prin intermediul unui formular de adaugare si transferul acestora catre o activitate principala. Reprezinta suportul pentru seminarul 3 din cadrul laboratorului **Dispozitive si Aplicatii Mobile**.
-###Definitii
+
+### Definitii
 - **Formular de adaugare:** 
   - este o activitate normala care are un singur scop, si anume: preluare tuturor informatiilor de la utilizator necesare unei alte activitati din aplicatie.
   - ciclul de viata este scurt
