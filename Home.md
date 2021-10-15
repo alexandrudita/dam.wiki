@@ -6,10 +6,11 @@ Adresa oficiala a cursului este [pdm.ase.ro](http://www.pdm.ase.ro). In sectiune
 2. Suport teoretic: 
    * [Seminar 1](https://github.com/alexandrudita/dam/wiki/Seminar-1)
    * [Seminar 2](https://github.com/alexandrudita/dam/wiki/Seminar-2)
-3. **Seminar 1091 & 1090:** Seminarul se va sustine online pe platforma Zoom la urmatoarea adresa: https://ase.zoom.us/j/6642233913?pwd=aE42bmo5Qll0blpyaEViRnNpTkJUQT09
+   * [Seminar 3](https://github.com/alexandrudita/dam/wiki/Seminar-3)
 
 ### How to 
 1. [Adaugarea unui meniu la nivelul unei activitati](https://github.com/alexandrudita/dam/wiki/Adaugarea-unui-meniu-la-nivelul-unei-activitati)
+2. [Tutorial StartActivityForResult - transfer de date intre activitati](https://github.com/alexandrudita/dam/wiki/Formular-de-adaugare--transfer-de-date-intre-activitati)
 
 ### Contact 
 Email: alexandru.dita@csie.ase.ro
