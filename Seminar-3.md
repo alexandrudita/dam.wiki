@@ -28,8 +28,8 @@
    * **parse()** - utilizata pentru extragerea unui obiect Date dintr-un String. Executie se realizeaza intr-un block de try-catch, deoarece metoda arunca o exceptie ce trebuie tratata; 
    * **format()** - utilizata pentru transformarea unui obiect Date in String. 
 
-###Materiale aditionale
-1.[Tutorial StartActivityForResult - transfer de date intre activitati](https://github.com/alexandrudita/dam/wiki/Formular-de-adaugare--transfer-de-date-intre-activitati)
+## Materiale aditionale
+1. [Tutorial StartActivityForResult - transfer de date intre activitati](https://github.com/alexandrudita/dam/wiki/Formular-de-adaugare--transfer-de-date-intre-activitati)
 2. [Varianta aplicatiei din seminarul 3 bazata pe Parcelable](https://github.com/alexandrudita/dam/wiki/Seminar3-Varianta-Parcelable)
 
 ![Formular Adaugare Date](https://github.com/alexandrudita/dam/blob/master/diverse/formular_adaugare.jpg)
