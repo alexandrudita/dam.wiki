@@ -94,3 +94,5 @@ Intr-un eveniment atasat unui buton din **SecondActivity** se vor adauga urmatoa
         };
     }
 
+
+![Formular Adaugare Date](https://github.com/alexandrudita/dam/blob/master/diverse/formular_adaugare.jpg)
