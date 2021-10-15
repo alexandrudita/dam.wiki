@@ -11,7 +11,7 @@ aceasta sectiuni puteti gasi modificarile necesare pentru a utiliza implementare
 * **putExtra()** -> metoda disponibila la nivelul clasei Intent, fiind utilizata pentru salvarea unui obiect custom in Intent. Clasa obiectului salvat implementeaza interfata Parcelable/Serializable.
 * **getParcelableExtra()** -> metoda disponibila la nivelul clasei Intent, fiind utilizata pentru preluare unui obiect custom din Intent. Clasa obiectului preluat implementeaza interfata Parcelable. Parametrul de intrare reprezinta cheia pe care s-a salvat obiectiul prin apelul metodei **putExtra()**.
 
-
+#### Arhiva proiectului este disponobila [aici](https://github.com/alexandrudita/dam/blob/master/diverse/Seminar3Parcelable.rar)
 ### Implemenarea clasei Student
 
     public class Student implements Parcelable {
