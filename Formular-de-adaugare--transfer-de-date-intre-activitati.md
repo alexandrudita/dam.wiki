@@ -6,7 +6,8 @@ Scopul acestui tutorial este de a prezenta pasii necesari pentru preluarea infor
   - ciclul de viata este scurt
   - este formata din componente vizuale necesare preluarii de informatii precum: TextInputEditText, Spinner, RadioButton, CheckBox, EditText etc.
   - este deschisa prin intermediul unui eveniment declansat in cadrul unei activitati
-###Nota
+
+### Nota
 - **MainActivity** - denumim activitatea la nivelul careia dorim sa incarcam informatiile preluate de la utilizator
 - **SecondActivity** - denumim formularul de adaugare deschis din *MainActivity* si care contine toate componentele vizuale necesare pentru preluarea informatiilor dorite
 
