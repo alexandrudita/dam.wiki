@@ -7,10 +7,14 @@ Adresa oficiala a cursului este [pdm.ase.ro](http://www.pdm.ase.ro). In sectiune
    * [Seminar 1](https://github.com/alexandrudita/dam/wiki/Seminar-1)
    * [Seminar 2](https://github.com/alexandrudita/dam/wiki/Seminar-2)
    * [Seminar 3](https://github.com/alexandrudita/dam/wiki/Seminar-3)
+   * [Seminar 4](https://github.com/alexandrudita/dam/wiki/Seminar-4)
 
 ### How to 
 1. [Adaugarea unui meniu la nivelul unei activitati](https://github.com/alexandrudita/dam/wiki/Adaugarea-unui-meniu-la-nivelul-unei-activitati)
 2. [Tutorial StartActivityForResult - transfer de date intre activitati](https://github.com/alexandrudita/dam/wiki/Formular-de-adaugare--transfer-de-date-intre-activitati)
+3. [Creare proiect cu meniu NavigationDrawer](https://github.com/alexandrudita/dam/wiki/Creare-proiect-cu-meniu-NavigationDrawer)
+4. [Adaugare BottomNavigationView](https://www.youtube.com/watch?v=tPV8xA7m-iw&t=5s)
+
 
 ### Contact 
 Email: alexandru.dita@csie.ase.ro
