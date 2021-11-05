@@ -3,7 +3,7 @@
 Adresa oficiala a cursului este [pdm.ase.ro](http://www.pdm.ase.ro). In sectiunea "Avizier" apar toate informatiile legate de proiect sau examen. 
 
 ### Anunt
-Pe online.ase.ro a fost incarcata prima tema pentru cei de la zi. 
+
 
 ### Laboratoare
 1. [Suport video](https://drive.google.com/drive/folders/1vwMSbPZZyAjGrEdPPz5mSXloKx-EuDRv?usp=sharing) - puteti accesa aceste video-uri **DOAR** prin intermediul adreselor institutionale.
