@@ -13,7 +13,7 @@ Pe online.ase.ro a fost incarcata prima tema pentru cei de la zi.
    * [Seminar 3](https://github.com/alexandrudita/dam/wiki/Seminar-3)
    * [Seminar 4](https://github.com/alexandrudita/dam/wiki/Seminar-4)
    * [Seminar 5](https://github.com/alexandrudita/dam/wiki/Seminar-5)
-3. **Seminar 1084, 1090 & 1091:** Seminarul se va sustine online pe platforma Zoom la urmatoarea adresa: https://ase.zoom.us/j/6642233913?pwd=aE42bmo5Qll0blpyaEViRnNpTkJUQT09
+   * [Seminar 6](https://github.com/alexandrudita/dam/wiki/Seminar-6)
 
 ### How to 
 1. [Adaugarea unui meniu la nivelul unei activitati](https://github.com/alexandrudita/dam/wiki/Adaugarea-unui-meniu-la-nivelul-unei-activitati)
