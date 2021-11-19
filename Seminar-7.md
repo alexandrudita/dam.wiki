@@ -6,7 +6,7 @@ paralele catre cel principal pe care ruleaza o activitate. Aceasta clasa realize
 resurselor disponobile la nivelul sistemului de operare si decide momentul oportun cand sa trimita 
 informatia dorita catre firul principal. Mai multe detalii [aici](https://developer.android.com/reference/android/os/Handler)
 
-![Thread - Procesare asincrona](https://github.com/alexandrudita/dam/blob/master/diverse/procesare_asincrona_thread.jpg)
+![Thread - Procesare asincrona](https://github.com/alexandrudita/dam/blob/master/diverse/procesare_asincrona_thread.png)
 
 ### Clase utilizate pentru conexiunea la retea
 
