@@ -12,6 +12,7 @@ Adresa oficiala a cursului este [pdm.ase.ro](http://www.pdm.ase.ro). In sectiune
    * [Seminar 5](https://github.com/alexandrudita/dam/wiki/Seminar-5)
    * [Seminar 6](https://github.com/alexandrudita/dam/wiki/Seminar-6)
    * [Seminar 7](https://github.com/alexandrudita/dam/wiki/Seminar-7)
+3. **Seminar 1084, 1090 & 1091:** Seminarul se va sustine online pe platforma Zoom la urmatoarea adresa: https://ase.zoom.us/j/6642233913?pwd=aE42bmo5Qll0blpyaEViRnNpTkJUQT09
 
 ### How to 
 1. [Adaugarea unui meniu la nivelul unei activitati](https://github.com/alexandrudita/dam/wiki/Adaugarea-unui-meniu-la-nivelul-unei-activitati)
