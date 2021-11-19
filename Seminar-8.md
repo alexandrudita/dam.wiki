@@ -13,3 +13,21 @@ resurselor disponobile la nivelul sistemului de operare si decide momentul oport
 informatia dorita catre firul principal. Mai multe detalii [aici](https://developer.android.com/reference/android/os/Handler)
 
 ![AsyncTaskRunner](https://github.com/alexandrudita/dam/blob/master/diverse/AsyncTaskRunner.png)
+### XML - Extensible Markup Language
+
+XML este un model de stocare a datelor nestructurate si semi-structurate. Avantaje: extensibilitate si validitate. Tipurile de date pe care le suporta un XML sunt: numeric(int, double, float), boolean si string.
+
+#### Elemente cheie XML: 
+* **<tag_name>** -> reprezinta tag de inceput
+* **</tag_name>** -> reprezinta tag de sfarsit.  
+
+#### Clase si metode utilizate pentru parsarea XML-urilor: 
+* **XmlPullParser** -> este o interfata care defineste toate metodele necesare pentru parsarea unui fisier xml primit sub forma de String/sir de biti. 
+* **getEventType()** -> o metoda care returneaza tipul evenimentului citit de parsator intr-o iteratie. Este un enum cu urmatoarele valori:
+  * TEXT - parsatorul a citit o valoare si nu un element specific fisierului XML
+  * START_TAG - parsatorul se afla pe un tag de inceput 
+  * END_TAG - parsatorul se afla pe un tag de final
+  * END_DOCUMENT - parsatorul a ajuns la finalul documentului
+* **next()** -> metoda avanseaza parsatorul catre urmatorul eveniment. 
+
+Mai multe detalii despre [XmlPullParser gasiti aici](https://developer.android.com/reference/org/xmlpull/v1/XmlPullParser).
