@@ -19,6 +19,9 @@ Adresa oficiala a cursului este [pdm.ase.ro](http://www.pdm.ase.ro). In sectiune
 2. [Tutorial StartActivityForResult - transfer de date intre activitati](https://github.com/alexandrudita/dam/wiki/Formular-de-adaugare--transfer-de-date-intre-activitati)
 3. [Creare proiect cu meniu NavigationDrawer](https://github.com/alexandrudita/dam/wiki/Creare-proiect-cu-meniu-NavigationDrawer)
 4. [Adaugare BottomNavigationView](https://www.youtube.com/watch?v=tPV8xA7m-iw&t=5s)
+5. [Utilizare ConstraintLayout](https://developer.android.com/training/constraint-layout)
+6. [Material Design - Building Theme in Android](https://material.io/blog/android-material-theme-shape)
+7. [Parsare fisier XML - Alt exemplu](https://github.com/alexandrudita/dam/wiki/Parsare-fisier-XML)
 
 
 ### Contact 
