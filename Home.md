@@ -23,6 +23,8 @@ Adresa oficiala a cursului este [pdm.ase.ro](http://www.pdm.ase.ro). In sectiune
 5. [Utilizare ConstraintLayout](https://developer.android.com/training/constraint-layout)
 6. [Material Design - Building Theme in Android](https://material.io/blog/android-material-theme-shape)
 7. [Parsare fisier XML - Alt exemplu](https://github.com/alexandrudita/dam/wiki/Parsare-fisier-XML)
+8. [Fisiere - Citire/Salvare External Storage](https://www.journaldev.com/9400/android-external-storage-read-write-save-file)
+9. [Fisiere - Citire/Salvare Internal Storage](https://www.journaldev.com/9383/android-internal-storage-example-tutorial)
 
 
 ### Contact 
