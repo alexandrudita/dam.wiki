@@ -15,7 +15,7 @@ Adresa oficiala a cursului este [pdm.ase.ro](http://www.pdm.ase.ro). In sectiune
    * [Seminar 7](https://github.com/alexandrudita/dam/wiki/Seminar-7)
    * [Seminar 8](https://github.com/alexandrudita/dam/wiki/Seminar-8)
    * [Seminar 9](https://github.com/alexandrudita/dam/wiki/Seminar-9)
-4. **Seminar 1084, 1090 & 1091:** Seminarul se va sustine online pe platforma Zoom la urmatoarea adresa: https://ase.zoom.us/j/6642233913?pwd=aE42bmo5Qll0blpyaEViRnNpTkJUQT09
+   * [Seminar 10](https://github.com/alexandrudita/dam/wiki/Seminar-10)
 
 ### How to 
 1. [Adaugarea unui meniu la nivelul unei activitati](https://github.com/alexandrudita/dam/wiki/Adaugarea-unui-meniu-la-nivelul-unei-activitati)
@@ -27,6 +27,9 @@ Adresa oficiala a cursului este [pdm.ase.ro](http://www.pdm.ase.ro). In sectiune
 7. [Parsare fisier XML - Alt exemplu](https://github.com/alexandrudita/dam/wiki/Parsare-fisier-XML)
 8. [Fisiere - Citire/Salvare External Storage](https://www.journaldev.com/9400/android-external-storage-read-write-save-file)
 9. [Fisiere - Citire/Salvare Internal Storage](https://www.journaldev.com/9383/android-internal-storage-example-tutorial)
+10. [Despre Singleton Design Pattern](https://www.journaldev.com/1377/java-singleton-design-pattern-best-practices-examples)
+11. [Room Foreign Key tutorial](https://android.jlelse.eu/android-architecture-components-room-relationships-bf473510c14a)
+12. [Room Foreign Key - Android Developer Documentation](https://developer.android.com/reference/android/arch/persistence/room/ForeignKey.html)
 
 
 ### Contact 
