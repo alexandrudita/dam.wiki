@@ -33,6 +33,7 @@ Adresa oficiala a cursului este [pdm.ase.ro](http://www.pdm.ase.ro). In sectiune
 10. [Despre Singleton Design Pattern](https://www.journaldev.com/1377/java-singleton-design-pattern-best-practices-examples)
 11. [Room Foreign Key tutorial](https://android.jlelse.eu/android-architecture-components-room-relationships-bf473510c14a)
 12. [Room Foreign Key - Android Developer Documentation](https://developer.android.com/reference/android/arch/persistence/room/ForeignKey.html)
+13. [RecyclerView Android](https://developer.android.com/guide/topics/ui/layout/recyclerview)
 
 
 ### Contact 
