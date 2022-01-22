@@ -18,7 +18,6 @@ Adresa oficiala a cursului este [pdm.ase.ro](http://www.pdm.ase.ro). In sectiune
    * [Seminar 10](https://github.com/alexandrudita/dam/wiki/Seminar-10)
    * [Seminar 11](https://github.com/alexandrudita/dam/wiki/Seminar-11)
    * [Seminar 12](https://github.com/alexandrudita/dam/wiki/Seminar-12)
-4. **Seminar grupele 1091, 1090 & 1084:** va puteti conecta pe Zoom la adresa urmatoare https://ase.zoom.us/j/6642233913?pwd=aE42bmo5Qll0blpyaEViRnNpTkJUQT09
 
 ### How to 
 1. [Adaugarea unui meniu la nivelul unei activitati](https://github.com/alexandrudita/dam/wiki/Adaugarea-unui-meniu-la-nivelul-unei-activitati)
@@ -34,6 +33,7 @@ Adresa oficiala a cursului este [pdm.ase.ro](http://www.pdm.ase.ro). In sectiune
 11. [Room Foreign Key tutorial](https://android.jlelse.eu/android-architecture-components-room-relationships-bf473510c14a)
 12. [Room Foreign Key - Android Developer Documentation](https://developer.android.com/reference/android/arch/persistence/room/ForeignKey.html)
 13. [RecyclerView Android](https://developer.android.com/guide/topics/ui/layout/recyclerview)
+14. [Metoda deprecated din versiunile mai vechi de Android - startActivityForResult - se folosea in loc de Launcher prezentat la seminar](https://www.javatpoint.com/android-startactivityforresult-example)
 
 
 ### Contact 
