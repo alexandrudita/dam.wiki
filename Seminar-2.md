@@ -34,7 +34,7 @@ Layouturile definesc structura interfetei grafice in aplicatiile mobile. Rolul a
 * **ArrayAdapter** -> este un adapter care foloseste un vector de obiecte. Sursa de preluare a vectorului poate sa fie: in memoria Java, din baza de date, din retea sau din strings.xml. Acest adapter este responsabil sa incarce fiecare element al vectorului intr-un TextView. De asemenea, Textview-ul este populat cu metoda toString() al obiectelor din vector.
 * **string-array** -> tag utilizat pentru definirea unui vector static in res/values/strings.xml
 
-### Alte tipuri de layouturi
+#### Alte tipuri de layouturi recomandate pentru studiu individual
 
 * **LinearLayout** -> pozitioneaza toate componentele vizuale intr-o singura directie (verticala/orizontala). Directia este specificata cu ajutorul proprietatii 'android:orientation'. De asemenea, permite distribuirea dinamica a spatiului intre componentele vizuale, prin intermediul proprietatilor: 
   * weightSum - este populata la nivelul tag-ului <LinearLayout>; valoarea acesteia este un intreg (nu conteaza valoarea) ce reprezinta numarul de unitati pe care containerul le poate imparti; 
@@ -42,9 +42,14 @@ Layouturile definesc structura interfetei grafice in aplicatiile mobile. Rolul a
 
    Mai multe detalii [aici](https://developer.android.com/reference/android/widget/LinearLayout)
  
+![Linear Layout Vertical](https://github.com/alexandrudita/dam/blob/master/diverse/linear_layout_vertical.png)
+![Linear Layout Horizontal](https://github.com/alexandrudita/dam/blob/master/diverse/linear_layout_horizontal.png)
+
 * **RelativeLayout** -> afiseaza elementele vizuale in pozitii relative. Pozitia se poate stabili atat in functie de parinte cat si de celelalte componente vizuale. Pozitia este stabilita din punctul stange-sus. Proprietati specifice: layout_alignParentTop, layout_alignParentLeft, layout_alignParentRight, layout_alignParentBottom, layout_centerVertical, layout_centerHorizontal, layout_below, layout_above, layout_toRightOf, layout_toLeftOf 
 
    Mai multe detalii [aici](https://developer.android.com/reference/android/widget/RelativeLayout)
+
+![Relative Layout](https://github.com/alexandrudita/dam/blob/master/diverse/relative_layout.png)
 
 * **DrawerLayout** -> utilizat pentru desenul meniurilor navigabile.  
 
@@ -57,10 +62,4 @@ Layouturile definesc structura interfetei grafice in aplicatiile mobile. Rolul a
 * **CoordinatorLayout** -> deriva din FrameLayout, fiind utilizat pentru afisarea Chrome-ului sau componentei NavigationDrawer.
 
    Mai multe detalii [aici](https://developer.android.com/reference/android/support/design/widget/CoordinatorLayout)
-
-![Linear Layout Vertical](https://github.com/alexandrudita/dam/blob/master/diverse/linear_layout_vertical.png)
-
-![Linear Layout Horizontal](https://github.com/alexandrudita/dam/blob/master/diverse/linear_layout_horizontal.png)
-
-![Relative Layout](https://github.com/alexandrudita/dam/blob/master/diverse/relative_layout.png)
 
