@@ -10,6 +10,9 @@ Adresa oficiala a cursului este [pdm.ase.ro](http://www.pdm.ase.ro). In sectiune
    * [Seminar 2](https://github.com/alexandrudita/dam/wiki/Seminar-2)
 
 ### How to 
+* [Tutorial ConstraintLayout](https://www.youtube.com/watch?v=c1W54y27cic&ab_channel=MobileDevelopersofBerkeley)
+* [Tutorial LinearLayout](https://abhiandroid.com/ui/linear-layout)
+* [Tutorial RelativeLayout](https://www.youtube.com/watch?v=gkh-5pmYEa0)
 
 ### Contact 
 Email: alexandru.dita@csie.ase.ro
