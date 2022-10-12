@@ -14,8 +14,9 @@ Adresa oficiala a cursului este [pdm.ase.ro](http://www.pdm.ase.ro). In sectiune
 * [Tutorial ConstraintLayout](https://www.youtube.com/watch?v=c1W54y27cic&ab_channel=MobileDevelopersofBerkeley)
 * [Tutorial LinearLayout](https://abhiandroid.com/ui/linear-layout)
 * [Tutorial RelativeLayout](https://www.youtube.com/watch?v=gkh-5pmYEa0)
+* [Utilizare ConstraintLayout](https://developer.android.com/training/constraint-layout)
 * [Material Design - Building Theme in Android](https://material.io/blog/android-material-theme-shape)
-* [Parsare fisier XML - Alt exemplu](https://github.com/alexandrudita/dam/wiki/Parsare-fisier-XML)
+
 
 ### Contact 
 Email: alexandru.dita@csie.ase.ro
