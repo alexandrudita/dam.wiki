@@ -8,11 +8,14 @@ Adresa oficiala a cursului este [pdm.ase.ro](http://www.pdm.ase.ro). In sectiune
 3. Suport teoretic: 
    * [Seminar 1](https://github.com/alexandrudita/dam/wiki/Seminar-1)
    * [Seminar 2](https://github.com/alexandrudita/dam/wiki/Seminar-2)
+   * [Seminar 3](https://github.com/alexandrudita/dam/wiki/Seminar-3)
 
 ### How to 
 * [Tutorial ConstraintLayout](https://www.youtube.com/watch?v=c1W54y27cic&ab_channel=MobileDevelopersofBerkeley)
 * [Tutorial LinearLayout](https://abhiandroid.com/ui/linear-layout)
 * [Tutorial RelativeLayout](https://www.youtube.com/watch?v=gkh-5pmYEa0)
+* [Material Design - Building Theme in Android](https://material.io/blog/android-material-theme-shape)
+* [Parsare fisier XML - Alt exemplu](https://github.com/alexandrudita/dam/wiki/Parsare-fisier-XML)
 
 ### Contact 
 Email: alexandru.dita@csie.ase.ro
