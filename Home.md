@@ -16,6 +16,8 @@ Adresa oficiala a cursului este [pdm.ase.ro](http://www.pdm.ase.ro). In sectiune
 * [Tutorial RelativeLayout](https://www.youtube.com/watch?v=gkh-5pmYEa0)
 * [Utilizare ConstraintLayout](https://developer.android.com/training/constraint-layout)
 * [Material Design - Building Theme in Android](https://material.io/blog/android-material-theme-shape)
+* [Tutorial---Adaugarea-unui-meniu-clasic-intr-o-activitate](https://github.com/alexandrudita/dam/wiki/Tutorial---Adaugarea-unui-meniu-clasic-intr-o-activitate)
+* [Tutorial---Crearea-unei-aplicatii-cu-meniu-navigabil-(NavigationDrawer)](https://github.com/alexandrudita/dam/wiki/Tutorial---Crearea-unei-aplicatii-cu-meniu-navigabil-(NavigationDrawer))
 
 
 ### Contact 
