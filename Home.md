@@ -1,6 +1,5 @@
 ### Informatii generale
 
-https://drive.google.com/drive/folders/1UPQRp790jYykHtjD10zZh7fEZc0Qxu14?usp=sharing
 
 Adresa oficiala a cursului este [pdm.ase.ro](http://www.pdm.ase.ro). In sectiunea "Avizier" apar toate informatiile legate de proiect sau examen. 
 
