@@ -10,6 +10,7 @@ Adresa oficiala a cursului este [pdm.ase.ro](http://www.pdm.ase.ro). In sectiune
    * [Seminar 1](https://github.com/alexandrudita/dam/wiki/Seminar-1)
    * [Seminar 2](https://github.com/alexandrudita/dam/wiki/Seminar-2)
    * [Seminar 3](https://github.com/alexandrudita/dam/wiki/Seminar-3)
+   * [Seminar 4](https://github.com/alexandrudita/dam/wiki/Seminar-4)
 
 ### How to 
 * [Tutorial ConstraintLayout](https://www.youtube.com/watch?v=c1W54y27cic&ab_channel=MobileDevelopersofBerkeley)
@@ -19,6 +20,7 @@ Adresa oficiala a cursului este [pdm.ase.ro](http://www.pdm.ase.ro). In sectiune
 * [Material Design - Building Theme in Android](https://material.io/blog/android-material-theme-shape)
 * [Tutorial - Adaugarea unui meniu clasic intr-o activitate](https://github.com/alexandrudita/dam/wiki/Tutorial---Adaugarea-unui-meniu-clasic-intr-o-activitate)
 * [Tutorial- Crearea unei aplicatii cu meniu navigabil (NavigationDrawer)](https://github.com/alexandrudita/dam/wiki/Tutorial:-Crearea-unei-aplicatii-cu-meniu-navigabil-(NavigationDrawer))
+* [Tutorial - Adaugarea meniu BottomNavigation](https://www.youtube.com/watch?v=tPV8xA7m-iw&t=5)
 
 
 ### Contact 
