@@ -12,6 +12,7 @@ Adresa oficiala a cursului este [pdm.ase.ro](http://www.pdm.ase.ro). In sectiune
    * [Seminar 3](https://github.com/alexandrudita/dam/wiki/Seminar-3)
    * [Seminar 4](https://github.com/alexandrudita/dam/wiki/Seminar-4)
    * [Seminar 5](https://github.com/alexandrudita/dam/wiki/Seminar-5)
+   * [Seminar 6](https://github.com/alexandrudita/dam/wiki/Seminar-6)
 
 ### How to 
 * [Tutorial ConstraintLayout](https://www.youtube.com/watch?v=c1W54y27cic&ab_channel=MobileDevelopersofBerkeley)
