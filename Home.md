@@ -14,6 +14,7 @@ Adresa oficiala a cursului este [pdm.ase.ro](http://www.pdm.ase.ro). In sectiune
    * [Seminar 5](https://github.com/alexandrudita/dam/wiki/Seminar-5)
    * [Seminar 6](https://github.com/alexandrudita/dam/wiki/Seminar-6)
    * [Seminar 7](https://github.com/alexandrudita/dam/wiki/Seminar-7)
+   * [Seminar 9](https://github.com/alexandrudita/dam/wiki/Seminar-9)
 
 ### How to 
 * [Tutorial ConstraintLayout](https://www.youtube.com/watch?v=c1W54y27cic&ab_channel=MobileDevelopersofBerkeley)
@@ -24,6 +25,7 @@ Adresa oficiala a cursului este [pdm.ase.ro](http://www.pdm.ase.ro). In sectiune
 * [Tutorial - Adaugarea unui meniu clasic intr-o activitate](https://github.com/alexandrudita/dam/wiki/Tutorial---Adaugarea-unui-meniu-clasic-intr-o-activitate)
 * [Tutorial- Crearea unei aplicatii cu meniu navigabil (NavigationDrawer)](https://github.com/alexandrudita/dam/wiki/Tutorial:-Crearea-unei-aplicatii-cu-meniu-navigabil-(NavigationDrawer))
 * [Tutorial - Adaugarea meniu BottomNavigation](https://www.youtube.com/watch?v=tPV8xA7m-iw&t=5)
+* [Parsare fisier XML - Alt exemplu](https://github.com/alexandrudita/dam/wiki/Parsare-fisier-XML)
 
 
 ### Contact 
