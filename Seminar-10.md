@@ -45,8 +45,9 @@ proprietate care prezinta lista de converters pe care Room ar trebui sa-i aplice
 operatiilor de tip select, insert si update. 
 
 ### Room Gradle dependencies 
-    implementation 'android.arch.persistence.room:runtime:1.1.1'
-    annotationProcessor 'android.arch.persistence.room:compiler:1.1.1'
+    implementation 'androidx.room:room-common:2.4.3'
+    implementation 'androidx.room:room-runtime:2.4.3'
+    annotationProcessor 'androidx.room:room-compiler:2.4.3'
 
 ### Schema integrare Room & SQLite intr-o aplicatie mobila
 
