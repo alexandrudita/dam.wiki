@@ -16,6 +16,7 @@ Adresa oficiala a cursului este [pdm.ase.ro](http://www.pdm.ase.ro). In sectiune
    * [Seminar 7](https://github.com/alexandrudita/dam/wiki/Seminar-7)
    * [Seminar 9](https://github.com/alexandrudita/dam/wiki/Seminar-9)
    * [Seminar 10](https://github.com/alexandrudita/dam/wiki/Seminar-10)
+   * [Seminar 11](https://github.com/alexandrudita/dam/wiki/Seminar-11)
 
 ### How to 
 * [Tutorial ConstraintLayout](https://www.youtube.com/watch?v=c1W54y27cic&ab_channel=MobileDevelopersofBerkeley)
@@ -27,6 +28,10 @@ Adresa oficiala a cursului este [pdm.ase.ro](http://www.pdm.ase.ro). In sectiune
 * [Tutorial- Crearea unei aplicatii cu meniu navigabil (NavigationDrawer)](https://github.com/alexandrudita/dam/wiki/Tutorial:-Crearea-unei-aplicatii-cu-meniu-navigabil-(NavigationDrawer))
 * [Tutorial - Adaugarea meniu BottomNavigation](https://www.youtube.com/watch?v=tPV8xA7m-iw&t=5)
 * [Parsare fisier XML - Alt exemplu](https://github.com/alexandrudita/dam/wiki/Parsare-fisier-XML)
+* [Fisiere - Citire/Salvare External Storage](https://www.journaldev.com/9400/android-external-storage-read-write-save-file)
+* [Fisiere - Citire/Salvare Internal Storage](https://www.journaldev.com/9383/android-internal-storage-example-tutorial)
+* [Room Foreign Key tutorial](https://android.jlelse.eu/android-architecture-components-room-relationships-bf473510c14a)
+* [Room Foreign Key - Android Developer Documentation](https://developer.android.com/reference/android/arch/persistence/room/ForeignKey.html)
 
 
 ### Contact 
