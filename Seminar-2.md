@@ -24,6 +24,12 @@ Layouturile definesc structura interfetei grafice in aplicatiile mobile. Rolul a
 
    Mai multe detalii [aici](https://developer.android.com/reference/android/support/design/widget/FloatingActionButton)
 
+In cadrul seminarului a fost proiectat ecranul urmator: 
+![Seminar 2 - AddActivity screen](https://github.com/alexandrudita/dam/blob/master/diverse/seminar2_layout.PNG)
+
+### Meniu clasic:
+Mai multe informatii despre adaugare unui meniu clasic puteti gasi [aici]().
+
 ### Alte elemente:
 * **getApplicationContext** -> metoda ce apartine clasei AppCompatActivity, fiind utilizata pentru obtinerea contextului aplicatiei mobile. Contextul reprezinta mediul de care se leaga toate componentele vizuale si activitatile. Fiecare solutie mobila are un context definit, astfel incat sistemul de operare Android sa stie ce informatii incarca in ecranul utilizatorului intr-un anumit moment de timp. 
 * **Intent** -> este o clasa care permite deschiderea unei activitati din interiorul alteia. De asemenea, este utilizata pentru transmiterea diferitelor tipuri de date intre activitati. Permite transferul atat a tipurilor primitive - int, long, double, String, cat si a clasele custom - acestea trebuie sa implementeze Serializable sau Parcelable. Constructorul clasei primeste Contextul aplicatiei si class type-ul activitatii pe care o deschidem. 
