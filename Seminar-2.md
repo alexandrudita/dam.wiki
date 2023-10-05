@@ -25,6 +25,7 @@ Layouturile definesc structura interfetei grafice in aplicatiile mobile. Rolul a
    Mai multe detalii [aici](https://developer.android.com/reference/android/support/design/widget/FloatingActionButton)
 
 In cadrul seminarului a fost proiectat ecranul urmator: 
+
 ![Seminar 2 - AddActivity screen](https://github.com/alexandrudita/dam/blob/master/diverse/seminar2_layout.PNG)
 
 ### Meniu clasic:
