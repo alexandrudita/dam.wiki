@@ -8,7 +8,7 @@ Adresa oficiala a cursului este [pdm.ase.ro](http://www.pdm.ase.ro). In sectiune
 2. Prerequisite-urile pentru seminariile prezentate in suportul video sunt disponibile: **[AICI](https://github.com/alexandrudita/dam/tree/master/prerequsite)**
 3. Suport teoretic: 
    * [Seminar 1](https://github.com/alexandrudita/dam/wiki/Seminar-1)
-   * [Seminar 1](https://github.com/alexandrudita/dam/wiki/Seminar-2)
+   * [Seminar 2](https://github.com/alexandrudita/dam/wiki/Seminar-2)
 
 ### How to 
 * [Tutorial: Adaugarea unui meniu clasic intr-o activitate](https://github.com/alexandrudita/dam/wiki/Tutorial-%E2%80%90-Adaugarea-unui-meniu-clasic-intr%E2%80%90o-activitate)
