@@ -28,7 +28,7 @@ In cadrul seminarului a fost proiectat ecranul urmator:
 ![Seminar 2 - AddActivity screen](https://github.com/alexandrudita/dam/blob/master/diverse/seminar2_layout.PNG)
 
 ### Meniu clasic:
-Mai multe informatii despre adaugare unui meniu clasic puteti gasi [aici]().
+Mai multe informatii despre adaugare unui meniu clasic puteti gasi [aici](https://github.com/alexandrudita/dam/wiki/Tutorial-%E2%80%90-Adaugarea-unui-meniu-clasic-intr%E2%80%90o-activitate).
 
 ### Alte elemente:
 * **getApplicationContext** -> metoda ce apartine clasei AppCompatActivity, fiind utilizata pentru obtinerea contextului aplicatiei mobile. Contextul reprezinta mediul de care se leaga toate componentele vizuale si activitatile. Fiecare solutie mobila are un context definit, astfel incat sistemul de operare Android sa stie ce informatii incarca in ecranul utilizatorului intr-un anumit moment de timp. 
