@@ -12,7 +12,8 @@ Adresa oficiala a cursului este [pdm.ase.ro](http://www.pdm.ase.ro). In sectiune
 
 ### How to 
 * [Tutorial: Adaugarea unui meniu clasic intr-o activitate](https://github.com/alexandrudita/dam/wiki/Tutorial-%E2%80%90-Adaugarea-unui-meniu-clasic-intr%E2%80%90o-activitate)
-* [Layout editor](https://developer.android.com/studio/write/layout-editor)
+* [Official documentation - Layout editor](https://developer.android.com/studio/write/layout-editor)
+* [Android Studio Layout Editor For Beginners]( https://www.codebrainer.com/blog/android-studio-layout-editor-for-beginners)
 
 
 
