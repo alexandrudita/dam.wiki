@@ -15,6 +15,12 @@ Adresa oficiala a cursului este [pdm.ase.ro](http://www.pdm.ase.ro). In sectiune
 * [Tutorial: Adaugarea unui meniu clasic intr-o activitate](https://github.com/alexandrudita/dam/wiki/Tutorial-%E2%80%90-Adaugarea-unui-meniu-clasic-intr%E2%80%90o-activitate)
 * [Official documentation - Layout editor](https://developer.android.com/studio/write/layout-editor)
 * [Android Studio Layout Editor For Beginners]( https://www.codebrainer.com/blog/android-studio-layout-editor-for-beginners)
+* [Tutorial ConstraintLayout](https://www.youtube.com/watch?v=c1W54y27cic&ab_channel=MobileDevelopersofBerkeley)
+* [Tutorial LinearLayout](https://abhiandroid.com/ui/linear-layout)
+* [Tutorial RelativeLayout](https://www.youtube.com/watch?v=gkh-5pmYEa0)
+* [Utilizare ConstraintLayout](https://developer.android.com/training/constraint-layout)
+* [Material Design - Building Theme in Android](https://material.io/blog/android-material-theme-shape)
+* [Tutorial: formular de adaugare - transfer de date intre activitati](https://github.com/alexandrudita/dam/wiki/Formular-de-adaugare-%E2%80%90-transfer-de-date-intre-activitati)
 
 
 
