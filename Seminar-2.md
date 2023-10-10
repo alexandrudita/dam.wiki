@@ -20,9 +20,6 @@ Layouturile definesc structura interfetei grafice in aplicatiile mobile. Rolul a
 * **Spinner** -> este o componenta vizuala ce asigura selectia unei optiuni dintr-o lista derulanta. Lista se incarca intr-un Spinner prin intermediul unui Adapter. 
 
    Mai multe detalii [aici](https://developer.android.com/guide/topics/ui/controls/spinner)
-* **FloatingActionButton** -> este o componenta vizuala ce a aparut in versiunile recente ale Android-ului, reprezentand o varianta imbunatatita a Button-ului. Acesta are forma de cerc, si inlocuieste eticheta cu o imagine vectoriala, ce se poate adauga in res/drawable. 
-
-   Mai multe detalii [aici](https://developer.android.com/reference/android/support/design/widget/FloatingActionButton)
 
 In cadrul seminarului a fost proiectat ecranul urmator: 
 
