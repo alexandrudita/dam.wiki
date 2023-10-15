@@ -11,6 +11,9 @@ Adresa oficiala a cursului este [pdm.ase.ro](http://www.pdm.ase.ro). In sectiune
    * [Seminar 2](https://github.com/alexandrudita/dam/wiki/Seminar-2)
    * [Seminar 3](https://github.com/alexandrudita/dam/wiki/Seminar-3)
 
+### How to fix Android Studio post installation issues
+Va rog sa accesati urmatoarea pagina: [Solutii pentru fixarea unor probleme intampinate la instalarea Android Studio](https://github.com/alexandrudita/dam/wiki/Solutii-pentru-fixarea-unor-probleme-intampinate-la-instalarea-Android-Studio)
+
 ### How to 
 * [Tutorial: Adaugarea unui meniu clasic intr-o activitate](https://github.com/alexandrudita/dam/wiki/Tutorial-%E2%80%90-Adaugarea-unui-meniu-clasic-intr%E2%80%90o-activitate)
 * [Official documentation - Layout editor](https://developer.android.com/studio/write/layout-editor)
@@ -21,6 +24,7 @@ Adresa oficiala a cursului este [pdm.ase.ro](http://www.pdm.ase.ro). In sectiune
 * [Utilizare ConstraintLayout](https://developer.android.com/training/constraint-layout)
 * [Material Design - Building Theme in Android](https://material.io/blog/android-material-theme-shape)
 * [Tutorial: formular de adaugare - transfer de date intre activitati](https://github.com/alexandrudita/dam/wiki/Formular-de-adaugare-%E2%80%90-transfer-de-date-intre-activitati)
+* [Documentatie oficiala - transfer date intre activitati](https://developer.android.com/training/basics/intents/result#java)
 
 
 
