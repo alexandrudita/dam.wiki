@@ -39,7 +39,7 @@
 
 
 ### Materiale aditionale
-[Tutorial StartActivityForResult - transfer de date intre activitati](https://github.com/alexandrudita/dam/wiki/Formular-de-adaugare:-transfer-de-date-intre-activitati)
+[Tutorial StartActivityForResult - transfer de date intre activitati](https://github.com/alexandrudita/dam/wiki/Formular-de-adaugare-%E2%80%90-transfer-de-date-intre-activitati)
 
 
 ![Formular Adaugare Date](https://github.com/alexandrudita/dam/blob/master/diverse/formular_adaugare.jpg)
