@@ -11,6 +11,7 @@ Adresa oficiala a cursului este [pdm.ase.ro](http://www.pdm.ase.ro). In sectiune
    * [Seminar 2](https://github.com/alexandrudita/dam/wiki/Seminar-2)
    * [Seminar 3](https://github.com/alexandrudita/dam/wiki/Seminar-3)
    * [Seminar 4](https://github.com/alexandrudita/dam/wiki/Seminar-4)
+   * [Seminar 5](https://github.com/alexandrudita/dam/wiki/Seminar-5)
 
 ### How to fix Android Studio post installation issues
 Va rog sa accesati urmatoarea pagina: [Solutii pentru fixarea unor probleme intampinate la instalarea Android Studio](https://github.com/alexandrudita/dam/wiki/Solutii-pentru-fixarea-unor-probleme-intampinate-la-instalarea-Android-Studio)
@@ -26,7 +27,8 @@ Va rog sa accesati urmatoarea pagina: [Solutii pentru fixarea unor probleme inta
 * [Material Design - Building Theme in Android](https://material.io/blog/android-material-theme-shape)
 * [Tutorial: formular de adaugare - transfer de date intre activitati](https://github.com/alexandrudita/dam/wiki/Formular-de-adaugare-%E2%80%90-transfer-de-date-intre-activitati)
 * [Documentatie oficiala - transfer date intre activitati](https://developer.android.com/training/basics/intents/result#java)
-
+* [Tutorial- Crearea unei aplicatii cu meniu navigabil (NavigationDrawer)](https://github.com/alexandrudita/dam/wiki/Tutorial-%E2%80%90-Crearea-unei-aplicatii-cu-meniu-nevigabil-NavigationDrawer)
+* [Tutorial - Adaugarea meniu BottomNavigation](https://www.youtube.com/watch?v=tPV8xA7m-iw&t=5)
 
 
 ### Contact 
