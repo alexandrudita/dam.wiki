@@ -58,12 +58,9 @@ Deschideti fisierul **content_main.xml** din res/layout. Continutul acestuia ar 
 Deschideti fisierul **nav_header_main.xml** din res/layout. Continutul acestuia ar trebui sa **NU** fie modificat.
 
 ### 13. Modificati activity_main_drawer.xml
-Deschideti fisierul **activity_main_drawer.xml** din res/menu. Continutul acestuia ar trebui sa **NU** fie modificat.
-
-### 14. Modificati activity_main_drawer.xml
 Deschideti fisierul **activity_main_drawer.xml** din res/menu. Modificati item-urile conform optiunilor pe care le doriti.
 
-### 15. Adaugare meniu in MainActivity
+### 14. Adaugare meniu in MainActivity
 Deschideti clasa MainActivity din pachetul eu.ase.ro.dam. 
 Modificati continutul astfel: 
 
@@ -109,15 +106,17 @@ Modificati continutul astfel:
         }
     }
 
-### 16. Modificare build.gradle(Module:app) 
-Deschideti fisierul build.gradle(Module:app) si eliminati din sectiunea dependecies urmtoarele elemente:
+### 15. Modificare build.gradle(Module:app) 
+Deschideti fisierul build.gradle(Module:app) si eliminati din sectiunea dependencies urmtoarele elemente:
 
 * `implementation 'androidx.lifecycle:lifecycle-livedata-ktx:2.6.2'`
 * `implementation 'androidx.lifecycle:lifecycle-viewmodel-ktx:2.6.2'`
 * `implementation 'androidx.navigation:navigation-fragment:2.7.4'`
 * `implementation 'androidx.navigation:navigation-ui:2.7.4'`
 
+Verificati daca **implementation 'com.google.android.material:material'** are versiunea 1.8.0 sau 1.9.0, in caz contrar ar trebui modificata pe una dintre cele doua optiuni. 
+
 Apasati pe butonul Sync Now - dreapta sus
 
-### 17. Rulati aplicatia
+### 16. Rulati aplicatia
 Aplicatia o puteti instala fie pe un emulator, fie pe un dispozitiv mobil cu sistem de operare Android. 
