@@ -13,6 +13,7 @@ Adresa oficiala a cursului este [pdm.ase.ro](http://www.pdm.ase.ro). In sectiune
    * [Seminar 4](https://github.com/alexandrudita/dam/wiki/Seminar-4)
    * [Seminar 5](https://github.com/alexandrudita/dam/wiki/Seminar-5)
 
+[LINK Prerequisite seminar 6](https://drive.google.com/file/d/1GWiGyqpCGx4ycjw3ESmM4PDBF5BQacQQ/view?usp=sharing)
 ### How to fix Android Studio post installation issues
 Va rog sa accesati urmatoarea pagina: [Solutii pentru fixarea unor probleme intampinate la instalarea Android Studio](https://github.com/alexandrudita/dam/wiki/Solutii-pentru-fixarea-unor-probleme-intampinate-la-instalarea-Android-Studio)
 
