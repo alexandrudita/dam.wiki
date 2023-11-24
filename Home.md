@@ -32,6 +32,9 @@ Va rog sa accesati urmatoarea pagina: [Solutii pentru fixarea unor probleme inta
 * [Documentatie oficiala - transfer date intre activitati](https://developer.android.com/training/basics/intents/result#java)
 * [Tutorial- Crearea unei aplicatii cu meniu navigabil (NavigationDrawer)](https://github.com/alexandrudita/dam/wiki/Tutorial-%E2%80%90-Crearea-unei-aplicatii-cu-meniu-nevigabil-NavigationDrawer)
 * [Tutorial - Adaugarea meniu BottomNavigation](https://www.youtube.com/watch?v=tPV8xA7m-iw&t=5)
+* [Parsare fisier XML - exemplu](https://github.com/alexandrudita/dam/wiki/Parsare-fisier-XML)
+* [Fisiere - Citire/Salvare External Storage](https://www.journaldev.com/9400/android-external-storage-read-write-save-file)
+* [Fisiere - Citire/Salvare Internal Storage](https://www.journaldev.com/9383/android-internal-storage-example-tutorial)
 
 
 ### Contact 
