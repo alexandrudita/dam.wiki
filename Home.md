@@ -15,6 +15,7 @@ Adresa oficiala a cursului este [pdm.ase.ro](http://www.pdm.ase.ro). In sectiune
    * [Seminar 6](https://github.com/alexandrudita/dam/wiki/Seminar-6)
    * [Seminar 7](https://github.com/alexandrudita/dam/wiki/Seminar-7)
    * [Seminar 9](https://github.com/alexandrudita/dam/wiki/Seminar-9)
+   * [Seminar 10](https://github.com/alexandrudita/dam/wiki/Seminar-10)
 
 ### How to fix Android Studio post installation issues
 Va rog sa accesati urmatoarea pagina: [Solutii pentru fixarea unor probleme intampinate la instalarea Android Studio](https://github.com/alexandrudita/dam/wiki/Solutii-pentru-fixarea-unor-probleme-intampinate-la-instalarea-Android-Studio)
@@ -35,7 +36,8 @@ Va rog sa accesati urmatoarea pagina: [Solutii pentru fixarea unor probleme inta
 * [Parsare fisier XML - exemplu](https://github.com/alexandrudita/dam/wiki/Parsare-fisier-XML)
 * [Fisiere - Citire/Salvare External Storage](https://www.journaldev.com/9400/android-external-storage-read-write-save-file)
 * [Fisiere - Citire/Salvare Internal Storage](https://www.journaldev.com/9383/android-internal-storage-example-tutorial)
-
+* [Room Foreign Key tutorial](https://android.jlelse.eu/android-architecture-components-room-relationships-bf473510c14a)
+* [Room Foreign Key - Android Developer Documentation](https://developer.android.com/reference/android/arch/persistence/room/ForeignKey.html)
 
 ### Contact 
 Email: alexandru.dita@csie.ase.ro
