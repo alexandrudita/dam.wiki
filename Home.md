@@ -1,7 +1,5 @@
 ### Informatii generale
 
-Feedback seminar: https://forms.gle/yxh4dt8w8Z9XJM4C9 
-
 Adresa oficiala a cursului este [pdm.ase.ro](http://www.pdm.ase.ro). In sectiunea "Avizier" apar toate informatiile legate de proiect sau examen. 
 
 ### Laboratoare
