@@ -2,6 +2,8 @@
 Adresa oficiala a cursului este [pdm.ase.ro](http://www.pdm.ase.ro). In sectiunea "Avizier" apar toate informatiile legate de proiect sau examen.
 
 :boom: Suportul video se poate accesa doar cu adresa institutionala. 
+
+:e-mail: alexandru.dita@csie.ase.ro
 ### :green_book: Seminar 1
 :clipboard: [Suport teoretic](https://github.com/alexandrudita/dam/wiki/Seminar-1)
 
@@ -10,6 +12,3 @@ Adresa oficiala a cursului este [pdm.ase.ro](http://www.pdm.ase.ro). In sectiune
 
 :pushpin: Alte resurse:
 * [Documentatie oficiala - Version Catalog](https://developer.android.com/build/migrate-to-catalogs)
-
-### :speech_balloon: Contact 
-:e-mail: alexandru.dita@csie.ase.ro
