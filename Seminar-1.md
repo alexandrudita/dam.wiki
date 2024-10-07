@@ -1,7 +1,7 @@
-### Mediu de lucru
+### :iphone: Mediu de lucru 
 Mediul de lucru pentru dezvoltarea aplicatiilor mobile este Android Studio.
 Disponibil [aici](http://developer.android.com/sdk/index.html).
-### Informatii aprofundate
+### :books: Informatii aprofundate
 * **Activitate** -> unitatea de baza dintr-un proiect Android. Orice aplicatie mobila are cel putin o activitate, care trebuie sa fie Main si Launcher. O activitate este formata din doua componente: o clasa Java - responsabila cu manipularea datelor; un fisier xml - responsabil cu construirea interfetei grafice
 * **res** -> folderul care contine toate resursele proiectului. Este format din layout, drawable, mipmap, values(colors.xml, styles.xml, strings.xml), menu etc.
 * **layout** -> folderul care contine xml-urile corespunzatoare unei activitati
