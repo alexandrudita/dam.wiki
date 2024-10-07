@@ -1,5 +1,6 @@
 ### :exclamation: Informatii generale
-Adresa oficiala a cursului este [pdm.ase.ro](http://www.pdm.ase.ro). In sectiunea "Avizier" apar toate informatiile legate de proiect sau examen. 
+Adresa oficiala a cursului este [pdm.ase.ro](http://www.pdm.ase.ro). In sectiunea "Avizier" apar toate informatiile legate de proiect sau examen.
+
 :boom: Suportul video se poate accesa doar cu adresa institutionala. 
 ### :green_book: Seminar 1
 :clipboard: [Suport teoretic](https://github.com/alexandrudita/dam/wiki/Seminar-1)
