@@ -1,6 +1,6 @@
-### :warning:Informatii generale
+### :warning: Informatii generale
 Adresa oficiala a cursului este [pdm.ase.ro](http://www.pdm.ase.ro). In sectiunea "Avizier" apar toate informatiile legate de proiect sau examen. 
-### :green_book:Seminar 1
+### :green_book: Seminar 1
 :clipboard: [Suport teoretic](https://github.com/alexandrudita/dam/wiki/Seminar-1)
 
 :movie_camera: [Android Studio - versiune laborator](https://drive.google.com/file/d/1-xYHnVoAZBiNeWu3_Iz3NXVC67J4kJrK/view?usp=sharing)
