@@ -15,8 +15,9 @@ Layouturile definesc structura interfetei grafice in aplicatiile mobile. Rolul a
 
    Mai multe detalii [aici](https://developer.android.com/guide/topics/ui/controls/spinner)
 
-In cadrul seminarului a fost proiectat ecranul urmator: 
+In cadrul seminarului au fost proiectate ecranale urmatoare: 
 
+![Seminar 2 - MainActivity screen](https://github.com/alexandrudita/dam/blob/master/diverse/seminar2_main_layout.PNG)
 ![Seminar 2 - AddActivity screen](https://github.com/alexandrudita/dam/blob/master/diverse/seminar2_layout.PNG)
 
 ### ⛏️ Alte elemente:
