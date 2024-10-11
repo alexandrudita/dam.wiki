@@ -1,4 +1,4 @@
-### :notebook_with_decorative_cover: Layout studiat
+### 📔 Layout studiat
 Layouturile definesc structura interfetei grafice in aplicatiile mobile. Rolul acestora este de a gazdui diferite componente vizuale (widgets) intr-o anumita ordine.
 
 * **ConstraintsLayout** -> reprezinta o combinatie intre LinearLayout si RelativeLayout. Proprietati specifice: layout_constraintStart_toStartOf, layout_constraintStart_toBottomOf, layout_constraintStart_toEndOf, layout_constraintStart_toTopOf, layout_constraintTop_toTopOf ..., layout_constraintBottom_toBottomOf etc
@@ -7,7 +7,7 @@ Layouturile definesc structura interfetei grafice in aplicatiile mobile. Rolul a
 
 ![Constraint Layout](https://github.com/alexandrudita/dam/blob/master/diverse/constraint_layout.png)
 
-### :eyeglasses: Componente vizuale:
+### 👓 Componente vizuale:
 * **TextInputLayout** -> este o componenta vizuala care este formata dintr-un EditText, iar in momentul in care user-ul completeaza campul hint-ul EditTextului este transformat intr-un TextView. 
 
    Mai multe detalii [aici](https://developer.android.com/reference/android/support/design/widget/TextInputLayout)
@@ -19,12 +19,12 @@ In cadrul seminarului a fost proiectat ecranul urmator:
 
 ![Seminar 2 - AddActivity screen](https://github.com/alexandrudita/dam/blob/master/diverse/seminar2_layout.PNG)
 
-### :pushpin: Alte elemente:
+### ⛏️ Alte elemente:
 * **getApplicationContext** -> metoda ce apartine clasei AppCompatActivity, fiind utilizata pentru obtinerea contextului aplicatiei mobile. Contextul reprezinta mediul de care se leaga toate componentele vizuale si activitatile. Fiecare solutie mobila are un context definit, astfel incat sistemul de operare Android sa stie ce informatii incarca in ecranul utilizatorului intr-un anumit moment de timp. 
 * **Intent** -> este o clasa care permite deschiderea unei activitati din interiorul alteia. De asemenea, este utilizata pentru transmiterea diferitelor tipuri de date intre activitati. Permite transferul atat a tipurilor primitive - int, long, double, String, cat si a clasele custom - acestea trebuie sa implementeze Serializable sau Parcelable. Constructorul clasei primeste Contextul aplicatiei si class type-ul activitatii pe care o deschidem. 
 * **startActivity** -> metoda ce apartine clasei AppCompatActivity, scopul metodei fiind deschidere unei activitati din interiorul alteia. Constructorul acesteia
 
-### :newspaper: Alte tipuri de layouturi recomandate pentru studiu individual
+### 📰 Alte tipuri de layouturi recomandate pentru studiu individual
 
 * **LinearLayout** -> pozitioneaza toate componentele vizuale intr-o singura directie (verticala/orizontala). Directia este specificata cu ajutorul proprietatii 'android:orientation'. De asemenea, permite distribuirea dinamica a spatiului intre componentele vizuale, prin intermediul proprietatilor: 
   * weightSum - este populata la nivelul tag-ului <LinearLayout>; valoarea acesteia este un intreg (nu conteaza valoarea) ce reprezinta numarul de unitati pe care containerul le poate imparti; 
