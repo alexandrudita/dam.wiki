@@ -34,5 +34,4 @@
 * **setOnClickListener** -> metoda ce apartine unor componente, precum: Button sau FloatingActionButton. Este declansata in momentul in care utilizatorul apasa pe componenta vizuala. Primeste ca parametru de intrare o instanta a unei clasei ce trebuie sa implementeze interfata View.OnclickListener. In momentul in care se implementeaza aceasta interfata este obligatoriu suprscrierea metodei onClick. In interiorul acesteia se adauga codul care e doreste sa se execute in momentul declansarii acestui eveniment.
 * **Intent** -> este o clasa care permite deschiderea unei activitati din interiorul alteia. De asemenea, este utilizata pentru transmiterea diferitelor tipuri de date intre activitati. Permite transferul atat a tipurilor primitive - int, long, double, String, cat si a clasele custom - acestea trebuie sa implementeze Serializable sau Parcelable. Constructorul clasei primeste Contextul aplicatiei si class type-ul activitatii pe care o deschidem. 
 
-### 🖼️ Formulare Adaugare Date:
 ![Formular Adaugare Date](https://github.com/alexandrudita/dam/blob/master/diverse/formular_adaugare.jpg)
