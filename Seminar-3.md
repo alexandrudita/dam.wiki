@@ -34,4 +34,12 @@
 * **setOnClickListener** -> metoda ce apartine unor componente, precum: Button sau FloatingActionButton. Este declansata in momentul in care utilizatorul apasa pe componenta vizuala. Primeste ca parametru de intrare o instanta a unei clasei ce trebuie sa implementeze interfata View.OnclickListener. In momentul in care se implementeaza aceasta interfata este obligatoriu suprscrierea metodei onClick. In interiorul acesteia se adauga codul care e doreste sa se execute in momentul declansarii acestui eveniment.
 * **Intent** -> este o clasa care permite deschiderea unei activitati din interiorul alteia. De asemenea, este utilizata pentru transmiterea diferitelor tipuri de date intre activitati. Permite transferul atat a tipurilor primitive - int, long, double, String, cat si a clasele custom - acestea trebuie sa implementeze Serializable sau Parcelable. Constructorul clasei primeste Contextul aplicatiei si class type-ul activitatii pe care o deschidem. 
 
+### 👓 Componente vizuale:
+* **RadioGroup** -> container special utilizat pentru gazduirea mai multor RadioButton-uri. Are aceleasi proprietati ca LinearLayout. Acesta asigura crearea unui context special pentru RadioButton-urile din interiorul sau, asigurand alegerea unei singure optiuni dintr-un set. 
+
+   Mai multe detalii [aici](https://developer.android.com/reference/android/widget/RadioGroup)
+* **RadioButton** -> O componenta vizuala ce are proprietatea checked pentru a stoca raspunsul utilizatorului. 
+
+   Mai multe detalii [aici](https://developer.android.com/guide/topics/ui/controls/radiobutton)
+
 ![Formular Adaugare Date](https://github.com/alexandrudita/dam/blob/master/diverse/formular_adaugare.jpg)
