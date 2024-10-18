@@ -30,3 +30,14 @@ Adresa oficiala a cursului este [pdm.ase.ro](http://www.pdm.ase.ro). In sectiune
 * [Tutorial RelativeLayout](https://www.youtube.com/watch?v=gkh-5pmYEa0)
 * [Utilizare ConstraintLayout](https://developer.android.com/training/constraint-layout)
 ----
+### 📙 Seminar 3
+📋 [Suport teoretic](https://github.com/alexandrudita/dam/wiki/Seminar-3)
+
+🎥 Suport video:
+* [Validarea si preluarea datelor introduse de user](https://drive.google.com/file/d/14NeGWZ6Qg-up4BoXMVQHIUYPUxApaNpW/view?usp=sharing)
+* [Transferul de date intre activitati](https://drive.google.com/file/d/1eUffzaLT2rV2ufhhMdt9Wi33cC-mJDjc/view?usp=sharing)
+
+📌 Alte resurse:
+* [Formular de adaugare ‐ transfer de date intre activitati](https://github.com/alexandrudita/dam/wiki/Formular-de-adaugare-%E2%80%90-transfer-de-date-intre-activitati)
+* [Documentatie oficiala - transfer date intre activitati](https://developer.android.com/training/basics/intents/result#java)
+----
