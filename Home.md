@@ -41,3 +41,12 @@ Adresa oficiala a cursului este [pdm.ase.ro](http://www.pdm.ase.ro). In sectiune
 * [Formular de adaugare ‐ transfer de date intre activitati](https://github.com/alexandrudita/dam/wiki/Formular-de-adaugare-%E2%80%90-transfer-de-date-intre-activitati)
 * [Documentatie oficiala - transfer date intre activitati](https://developer.android.com/training/basics/intents/result#java)
 ----
+### 📗 Seminar 4
+📋 [Suport teoretic](https://github.com/alexandrudita/dam/wiki/Seminar-4)
+
+🎥 Suport video:
+* [Adaugarea unui NavigationDrawerLayout](https://drive.google.com/file/d/1-JQSVeIJuEKpihUr27no9ub3oSIIwyi2/view?usp=sharing)
+
+📌 Alte resurse:
+* [Tutorial - Crearea unei aplicatii cu meniu nevigabil NavigationDrawer](https://github.com/alexandrudita/dam/wiki/Tutorial-%E2%80%90-Crearea-unei-aplicatii-cu-meniu-nevigabil-NavigationDrawer)
+----
