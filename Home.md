@@ -49,4 +49,5 @@ Adresa oficiala a cursului este [pdm.ase.ro](http://www.pdm.ase.ro). In sectiune
 
 📌 Alte resurse:
 * [Tutorial - Crearea unei aplicatii cu meniu nevigabil NavigationDrawer](https://github.com/alexandrudita/dam/wiki/Tutorial-%E2%80%90-Crearea-unei-aplicatii-cu-meniu-nevigabil-NavigationDrawer)
+* [Tutorial - Adaugarea meniu BottomNavigation](https://www.youtube.com/watch?v=tPV8xA7m-iw&t=5)
 ----
