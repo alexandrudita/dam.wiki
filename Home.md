@@ -46,6 +46,8 @@ Adresa oficiala a cursului este [pdm.ase.ro](http://www.pdm.ase.ro). In sectiune
 
 🎥 Suport video:
 * [Adaugarea unui NavigationDrawerLayout](https://drive.google.com/file/d/1-JQSVeIJuEKpihUr27no9ub3oSIIwyi2/view?usp=sharing)
+* [Formular de Adaugare, validare si transfer de date intre activitati](https://drive.google.com/file/d/1r2PZM4DLzu9474H9Rks0_e67vrYxSQ7R/view?usp=sharing)
+* [Fragment: Adaugare, populare UI si incarcare in activitate](https://drive.google.com/file/d/1aSrKesNKxDR4XRv1JjWAsCg1KugoJLP-/view?usp=sharing)
 
 📌 Alte resurse:
 * [Tutorial - Crearea unei aplicatii cu meniu nevigabil NavigationDrawer](https://github.com/alexandrudita/dam/wiki/Tutorial-%E2%80%90-Crearea-unei-aplicatii-cu-meniu-nevigabil-NavigationDrawer)
