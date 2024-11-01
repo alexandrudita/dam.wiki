@@ -53,3 +53,13 @@ Adresa oficiala a cursului este [pdm.ase.ro](http://www.pdm.ase.ro). In sectiune
 * [Tutorial - Crearea unei aplicatii cu meniu nevigabil NavigationDrawer](https://github.com/alexandrudita/dam/wiki/Tutorial-%E2%80%90-Crearea-unei-aplicatii-cu-meniu-nevigabil-NavigationDrawer)
 * [Tutorial - Adaugarea meniu BottomNavigation](https://www.youtube.com/watch?v=tPV8xA7m-iw&t=5)
 ----
+### 📘 Seminar 5
+📋 [Suport teoretic](https://github.com/alexandrudita/dam/wiki/Seminar-5)
+
+🎥 Suport video:
+* [Adaugarea unui meniu clasic](https://drive.google.com/file/d/1L4B2UXtlIeFg9481eW5kW7IXZwuP_nkn/view?usp=sharing)
+* [Fragment: transferul de date de la o activitate](https://drive.google.com/file/d/1hR0WmBsco2viPDMFu0IW5tgUJPm0DHmt/view?usp=sharing)
+
+📌 Alte resurse:
+* [Tutorial - Adaugarea unui meniu clasic](https://github.com/alexandrudita/dam/wiki/Tutorial-%E2%80%90-Adaugarea-unui-meniu-clasic-intr%E2%80%90o-activitate)
+----
