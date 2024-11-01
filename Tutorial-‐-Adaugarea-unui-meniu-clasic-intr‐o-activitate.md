@@ -1,4 +1,4 @@
-###⚒️ Implementare
+### ⚒️ Implementare
 1. Click dreapta pe folder-ul res -> New -> Android Resource Directory -> Resource type: menu
 2. Click dreapta pe folderul menu(aflat in res) -> New -> Menu resource file -> in File name introduceti numele fisierului
 3. In fisierul creat anterior adaugati item-urile dorite.
