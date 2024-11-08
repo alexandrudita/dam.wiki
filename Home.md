@@ -68,4 +68,7 @@ Adresa oficiala a cursului este [pdm.ase.ro](http://www.pdm.ase.ro). In sectiune
 
 🎥 Suport video:
 * [Adaugarea unui Adapter personalizat](https://drive.google.com/file/d/1GUnUXjoQ7syPtDGDINXNiylMU3HG8TPO/view?usp=sharing)
+
+📌 Alte resurse:
+* [Tutorial Custom Array Adapter](https://medium.com/mindorks/custom-array-adapters-made-easy-b6c4930560dd)
 ----
