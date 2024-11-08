@@ -63,3 +63,9 @@ Adresa oficiala a cursului este [pdm.ase.ro](http://www.pdm.ase.ro). In sectiune
 📌 Alte resurse:
 * [Tutorial - Adaugarea unui meniu clasic](https://github.com/alexandrudita/dam/wiki/Tutorial-%E2%80%90-Adaugarea-unui-meniu-clasic-intr%E2%80%90o-activitate)
 ----
+### 📙 Seminar 6
+📋 [Suport teoretic](https://github.com/alexandrudita/dam/wiki/Seminar-6)
+
+🎥 Suport video:
+* [Adaugarea unui Adapter personalizat](https://drive.google.com/file/d/1GUnUXjoQ7syPtDGDINXNiylMU3HG8TPO/view?usp=sharing)
+----
