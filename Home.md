@@ -4,6 +4,7 @@ Adresa oficiala a cursului este [pdm.ase.ro](http://www.pdm.ase.ro). In sectiune
 💥 Suportul video se poate accesa doar cu adresa institutionala. 
 
 📧 alexandru.dita@csie.ase.ro
+### JSON URL - Seminar 7: https://api.npoint.io/5380854edf409813c032
 ----
 ### 📗 Seminar 1
 📋 [Suport teoretic](https://github.com/alexandrudita/dam/wiki/Seminar-1)
