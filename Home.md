@@ -77,6 +77,5 @@ Adresa oficiala a cursului este [pdm.ase.ro](http://www.pdm.ase.ro). In sectiune
 
 🎥 Suport video:
 * [Acces retea si procesare paralela cu Thread si ExecutorService](https://drive.google.com/file/d/1le6_-xqbONGHtmkWAMAajPa01ExtyBnK/view?usp=sharing)
-* [Formular de Adaugare, validare si transfer de date intre activitati](https://drive.google.com/file/d/1r2PZM4DLzu9474H9Rks0_e67vrYxSQ7R/view?usp=sharing)
 * [AsyncTaskRunner - implementare abstracta de procesare asincrona](https://drive.google.com/file/d/1hOOWz0hFpRUIVBIA3LJX52KGKwqbJQ2f/view?usp=sharing)
 ----
