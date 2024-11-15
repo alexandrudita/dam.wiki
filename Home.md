@@ -4,7 +4,6 @@ Adresa oficiala a cursului este [pdm.ase.ro](http://www.pdm.ase.ro). In sectiune
 💥 Suportul video se poate accesa doar cu adresa institutionala. 
 
 📧 alexandru.dita@csie.ase.ro
-### JSON URL - Seminar 7: https://api.npoint.io/5380854edf409813c032
 ----
 ### 📗 Seminar 1
 📋 [Suport teoretic](https://github.com/alexandrudita/dam/wiki/Seminar-1)
@@ -72,4 +71,12 @@ Adresa oficiala a cursului este [pdm.ase.ro](http://www.pdm.ase.ro). In sectiune
 
 📌 Alte resurse:
 * [Tutorial Custom Array Adapter](https://medium.com/mindorks/custom-array-adapters-made-easy-b6c4930560dd)
+----
+### 📗 Seminar 7
+📋 [Suport teoretic](https://github.com/alexandrudita/dam/wiki/Seminar-7)
+
+🎥 Suport video:
+* [Acces retea si procesare paralela cu Thread si ExecutorService](https://drive.google.com/file/d/1le6_-xqbONGHtmkWAMAajPa01ExtyBnK/view?usp=sharing)
+* [Formular de Adaugare, validare si transfer de date intre activitati](https://drive.google.com/file/d/1r2PZM4DLzu9474H9Rks0_e67vrYxSQ7R/view?usp=sharing)
+* [AsyncTaskRunner - implementare abstracta de procesare asincrona](https://drive.google.com/file/d/1hOOWz0hFpRUIVBIA3LJX52KGKwqbJQ2f/view?usp=sharing)
 ----
