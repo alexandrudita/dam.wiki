@@ -11,6 +11,9 @@ Este utilizata pentru a transmite diferite informatii care sunt procesate pe fir
 paralele catre cel principal pe care ruleaza o activitate prin intermediul unui obiect Looper. Aceasta clasa realizeaza o analiza a 
 resurselor disponibile la nivelul sistemului de operare si decide momentul oportun cand sa trimita 
 informatia dorita catre Looper-ul asociat firului principal. Mai multe detalii [aici](https://developer.android.com/reference/android/os/Handler)
+#### Procesare asincrona prin intermediul clasei Thread
+![ThreadAsync](https://github.com/alexandrudita/dam/blob/master/diverse/procesare_asincrona_thread.png)
+#### Procesare asincrona abstractizata
 
 ![AsyncTaskRunner](https://github.com/alexandrudita/dam/blob/master/diverse/AsyncTaskRunner.png)
 
