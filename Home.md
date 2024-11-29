@@ -79,3 +79,15 @@ Adresa oficiala a cursului este [pdm.ase.ro](http://www.pdm.ase.ro). In sectiune
 * [Acces retea si procesare paralela cu Thread si ExecutorService](https://drive.google.com/file/d/1le6_-xqbONGHtmkWAMAajPa01ExtyBnK/view?usp=sharing)
 * [AsyncTaskRunner - implementare abstracta de procesare asincrona](https://drive.google.com/file/d/1hOOWz0hFpRUIVBIA3LJX52KGKwqbJQ2f/view?usp=sharing)
 ----
+### 📘 Seminar 9
+📋 [Suport teoretic](https://github.com/alexandrudita/dam/wiki/Seminar-9)
+
+🎥 Suport video:
+* [Parsare JSON](https://drive.google.com/file/d/1cfi8IUGTro6aXqjAQcPWo_Y9y-JpAemh/view?usp=sharing)
+* [Integrare SharedPreferences](https://drive.google.com/file/d/10WsVjKwCuzXqIIFGmdL-AZwBFokk4AtR/view?usp=sharing)
+
+📌 Alte resurse:
+* [Parsare fisier XML - exemplu](    https://github.com/alexandrudita/dam/wiki/Parsare-fisier-XML)
+* [Fisiere - Citire/Salvare External Storage](https://www.journaldev.com/9400/android-external-storage-read-write-save-file)
+* [Fisiere - Citire/Salvare Internal Storage](https://www.journaldev.com/9383/android-internal-storage-example-tutorial)
+----
