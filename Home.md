@@ -14,12 +14,15 @@ build.gradle
     annotationProcessor libs.room.compiler
 	
 libs.versions
+
 roomVersion = "2.6.1"
 
 libs.libraries
 
 room-common = { group = "androidx.room", name = "room-common", version.ref = "roomVersion" }
+
 room-runtime = { group = "androidx.room", name = "room-runtime", version.ref = "roomVersion" }
+
 room-compiler = { group = "androidx.room", name = "room-compiler", version.ref = "roomVersion" }
 
 ----
