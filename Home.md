@@ -91,3 +91,15 @@ Adresa oficiala a cursului este [pdm.ase.ro](http://www.pdm.ase.ro). In sectiune
 * [Fisiere - Citire/Salvare External Storage](https://www.journaldev.com/9400/android-external-storage-read-write-save-file)
 * [Fisiere - Citire/Salvare Internal Storage](https://www.journaldev.com/9383/android-internal-storage-example-tutorial)
 ----
+### 📙 Seminar 10 & 11
+📋 [Suport teoretic](https://github.com/alexandrudita/dam/wiki/Seminar-10-&-11)
+
+🎥 Suport video:
+* [Editarea si stergerea unui element din ListView](https://drive.google.com/file/d/1x8MVwD_idYpDQOJMUtlPJQ_G4AiOUFKV/view?usp=sharing)
+* [Room SQLite - adaugare operatii DDL](https://drive.google.com/file/d/1SO3wZJkZkaZdUMBbaIDZ6ml8xGZyUv3J/view?usp=sharing)
+* [Room SQLite - adaugare operatii DML](https://drive.google.com/file/d/1EHjNFMT7Xa5QIGSnNlObhpo8wPrMnX3Y/view?usp=sharing)
+
+📌 Alte resurse:
+* [Room Foreign Key tutorial](https://android.jlelse.eu/android-architecture-components-room-relationships-bf473510c14a)
+* [Room Foreign Key - Android Developer Documentation](https://developer.android.com/reference/android/arch/persistence/room/ForeignKey.html)
+----
