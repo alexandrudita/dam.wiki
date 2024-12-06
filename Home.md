@@ -4,27 +4,6 @@ Adresa oficiala a cursului este [pdm.ase.ro](http://www.pdm.ase.ro). In sectiune
 💥 Suportul video se poate accesa doar cu adresa institutionala. 
 
 📧 alexandru.dita@csie.ase.ro
-
-### S10 - ROOM dependencies
-
-build.gradle
-
-    implementation libs.room.common
-    implementation libs.room.runtime
-    annotationProcessor libs.room.compiler
-	
-libs.versions
-
-roomVersion = "2.6.1"
-
-libs.libraries
-
-room-common = { group = "androidx.room", name = "room-common", version.ref = "roomVersion" }
-
-room-runtime = { group = "androidx.room", name = "room-runtime", version.ref = "roomVersion" }
-
-room-compiler = { group = "androidx.room", name = "room-compiler", version.ref = "roomVersion" }
-
 ----
 ### 📗 Seminar 1
 📋 [Suport teoretic](https://github.com/alexandrudita/dam/wiki/Seminar-1)
