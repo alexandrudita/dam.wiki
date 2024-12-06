@@ -34,6 +34,10 @@ Aceasta adnotare are trei proprietati, si anume:
 careia la runtime compilatorul extrage scriptul sql pentru operatia de insert. 
 * **@Query** -> este aplicata asupra unei metode din cadrul interfetei adnotate cu @Dao. Are o singura proprietate, 
 care este obligatorie, ce contine cod sql, reprezentand selectul pe care il apeleaza Room la executie
+* **@Update** -> este aplicata asupra unei metode din cadrul interfetei adnotate cu @Dao, prin intermediul 
+careia la runtime compilatorul extrage scriptul sql pentru operatia de update. 
+* **@Delete** -> este aplicata asupra unei metode din cadrul interfetei adnotate cu @Dao, prin intermediul 
+careia la runtime compilatorul extrage scriptul sql pentru operatia de delete. 
 * **@TypeConverter** -> este aplicata asupra unor metode. Asigura conversia intre doua tipuri de date 
 neomogene. Este utilizata in special pentru conversia de la Date la Long/int/String si invers. 
 * **@TypeConverters** -> este aplicata asupra clasei abstracte care extinde RoomDatabase. Are o singura 
