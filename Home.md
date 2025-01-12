@@ -4,6 +4,24 @@ Adresa oficiala a cursului este [pdm.ase.ro](http://www.pdm.ase.ro). In sectiune
 💥 Suportul video se poate accesa doar cu adresa institutionala. 
 
 📧 alexandru.dita@csie.ase.ro
+
+----
+### Firebase libs:
+#### [Version] 
+```
+gs = "4.4.2"
+firebaseVersion = "33.7.0"
+```
+#### [Plugins]
+```
+google-services = { id = "com.google.gms.google-services", version.ref = "gs" }
+```
+#### [Libraries]
+```
+firebase-boom = { group = "com.google.firebase", name = "firebase-bom", version.ref = "firebaseVersion" }
+firebase-database = { group = "com.google.firebase", name = "firebase-database" }
+firebase-analytics = { group = "com.google.firebase", name = "firebase-analytics" }
+```
 ----
 ### 📗 Seminar 1
 📋 [Suport teoretic](https://github.com/alexandrudita/dam/wiki/Seminar-1)
