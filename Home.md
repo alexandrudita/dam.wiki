@@ -103,3 +103,6 @@ Adresa oficiala a cursului este [pdm.ase.ro](http://www.pdm.ase.ro). In sectiune
 * [Room Foreign Key tutorial](https://android.jlelse.eu/android-architecture-components-room-relationships-bf473510c14a)
 * [Room Foreign Key - Android Developer Documentation](https://developer.android.com/reference/android/arch/persistence/room/ForeignKey.html)
 ----
+### 📗 Seminar 13 & 14
+📋 [Suport teoretic](https://github.com/alexandrudita/dam/wiki/Seminar-13-&-14)
+----
