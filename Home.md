@@ -105,4 +105,5 @@ Adresa oficiala a cursului este [pdm.ase.ro](http://www.pdm.ase.ro). In sectiune
 ----
 ### 📗 Seminar 13 & 14
 📋 [Suport teoretic](https://github.com/alexandrudita/dam/wiki/Seminar-13-&-14)
+
 ----
