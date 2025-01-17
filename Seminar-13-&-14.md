@@ -46,19 +46,32 @@ Firebase la obiecte Java. Este preluat prin intermediul evenimentelor **addValue
 respectiv **removeEventListener**
 
 ### 🏗️ Firebase Realtime Database Gradle dependencies 
-#### 📑 Versions 
+#### 📑 Catalog Versions - [Versions] 
 ```
 gs = "4.4.2"
 firebaseVersion = "33.7.0"
 ```
-#### 🔌 Plugins
+#### 🔌 Catalog Versions - [Plugins]
 ```
 google-services = { id = "com.google.gms.google-services", version.ref = "gs" }
 ```
-#### 🔖 Libraries
+#### 🔖 Catalog Versions - [Libraries]
 ```
 firebase-bom = { group = "com.google.firebase", name = "firebase-bom", version.ref = "firebaseVersion" }
 firebase-database = { group = "com.google.firebase", name = "firebase-database" }
 firebase-analytics = { group = "com.google.firebase", name = "firebase-analytics" }
 ```
-#### 🍪 build.gradle - dependencies
+#### 🔌 build.gradle (Module:app) - plugins
+```
+alias(libs.plugins.google.services)
+```
+#### 🍪 build.gradle (Module:app) - dependencies
+```
+implementation platform(libs.firebase.bom)
+implementation libs.firebase.analytics
+implementation libs.firebase.database
+```
+#### 🔌 build.gradle (Project) - plugins
+```
+alias(libs.plugins.google.services) apply false
+```
